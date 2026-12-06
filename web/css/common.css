@@ -34,4 +34,32 @@
     --font-weight: 400;
     --line-height: 19px;
     --btnfont: 16px;
+
+    /* --- Misc --- */
+    --transition: all 0.3s ease;
+
+    /* --- Font sizes / line heights: DESKTOP (default) --- */
+    --hero-title-size: 161px;
+    --hero-title-line-height: 145px;
+    --subhero-title-size: 57px;
+    --subhero-title-line-height: 62px;
+    --section-subtitle-size: 14px;
+    --section-subtitle-line-height: 14px;
+    --element-title-size: 47px;
+    --element-title-line-height: 53px;
+    --menu-title-size: 35px;
+    --menu-title-line-height: 39px;
+    --menu-item-size: 23px;
+    --menu-item-line-height: 1.2;
+    --footer-title-size: 210px;
+    --footer-title-line-height: 232px;
+    --footer-subtitle-size: 35px;
+    --footer-subtitle-line-height: 39px;
+    --location-title-size: 47px;
+    --location-title-line-height: 1.1;
+    --location-decor-size: 145px;
+    --location-decor-line-height: 1;
+    --location-info-size: 19px;
+    --location-info-line-height: 24px;
+    --paragraph-size: 16px;
 }
