@@ -48,6 +48,7 @@
     --section-title-line-height: 62px;
     --section-subtitle-size: 14px;
     --section-subtitle-line-height: 14px;
+    --section-subtitle-letter-spacing: 0;
 
     /* section-highlight */
     --section-highlight-title-size: 57px;
