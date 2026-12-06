@@ -62,54 +62,121 @@
     --location-info-size: 19px;
     --location-info-line-height: 24px;
     --paragraph-size: 16px;
+}
 
-    /* Tablet — 1278px */
-    @media (max-width: 1278px) {
-        :root {
-            --hero-title-size: 134px;
-            --hero-title-line-height: 121px;
-            --subhero-title-size: 38px;
-            --subhero-title-line-height: 62px;
-            --section-title-size: 36px;
-            --section-title-line-height: 53px;
-            --section-subtitle-line-height: 1.16px;
-            --element-title-size: 36px;
-            --element-title-line-height: 40px;
-            --menu-title-size: 28px;
-            --menu-title-line-height: 39px;
-            --menu-item-size: 20px;
-            --footer-title-size: 171px;
-            --footer-title-line-height: 232px;
-            --footer-subtitle-size: 28px;
-            --footer-subtitle-line-height: 31px;
-            --location-title-size: 44px;
-            --location-decor-size: 134px;
-        }
+/* Tablet — 1278px */
+@media (max-width: 1278px) {
+    :root {
+        --hero-title-size: 134px;
+        --hero-title-line-height: 121px;
+        --subhero-title-size: 38px;
+        --subhero-title-line-height: 62px;
+        --section-title-size: 36px;
+        --section-title-line-height: 53px;
+        --section-subtitle-line-height: 1.16px;
+        --element-title-size: 36px;
+        --element-title-line-height: 40px;
+        --menu-title-size: 28px;
+        --menu-title-line-height: 39px;
+        --menu-item-size: 20px;
+        --footer-title-size: 171px;
+        --footer-title-line-height: 232px;
+        --footer-subtitle-size: 28px;
+        --footer-subtitle-line-height: 31px;
+        --location-title-size: 44px;
+        --location-decor-size: 134px;
     }
+}
 
 
-    /* Mobile — 766px */
-    @media (max-width: 766px) {
-        :root {
-            --hero-title-size: 100px;
-            --hero-title-line-height: 90px;
-            --subhero-title-size: 36px;
-            --subhero-title-line-height: 62px;
-            --section-title-size: 26px;
-            --section-title-line-height: 53px;
-            --section-subtitle-line-height: 1.04px;
-            --element-title-size: 31px;
-            --element-title-line-height: 35px;
-            --menu-title-size: 19px;
-            --menu-title-line-height: 39px;
-            --menu-item-size: 19px;
-            --footer-title-size: 100px;
-            --footer-title-line-height: 143px;
-            --footer-subtitle-size: 26px;
-            --footer-subtitle-line-height: 28px;
-            --location-title-size: 44px;
-            --location-decor-size: 100px;
-            --location-info-size: 17px;
-        }
+/* Mobile — 766px */
+@media (max-width: 766px) {
+    :root {
+        --hero-title-size: 100px;
+        --hero-title-line-height: 90px;
+        --subhero-title-size: 36px;
+        --subhero-title-line-height: 62px;
+        --section-title-size: 26px;
+        --section-title-line-height: 53px;
+        --section-subtitle-line-height: 1.04px;
+        --element-title-size: 31px;
+        --element-title-line-height: 35px;
+        --menu-title-size: 19px;
+        --menu-title-line-height: 39px;
+        --menu-item-size: 19px;
+        --footer-title-size: 100px;
+        --footer-title-line-height: 143px;
+        --footer-subtitle-size: 26px;
+        --footer-subtitle-line-height: 28px;
+        --location-title-size: 44px;
+        --location-decor-size: 100px;
+        --location-info-size: 17px;
     }
+}
+
+/* === GLOBAL RESET === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* === BUTTONS === */
+.btn-main,
+.btn-read,
+.btn-location {
+    display: inline-block;
+    font-family: var(--lilita);
+    font-size: var(--btnfont);
+    font-weight: var(--font-weight);
+    line-height: var(--line-height);
+    text-decoration: none;
+    text-align: center;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+/* btn-main */
+.btn-main {
+    padding: 18px 40px;
+    color: var(--beigewhite);
+    background-color: var(--yellow);
+}
+
+.btn-main:hover {
+    background-color: var(--hover-yellow);
+}
+
+/* btn-contact (modifier of btn-main) */
+.btn-main.btn-contact {
+    padding: 15px 24px;
+}
+
+/* btn-send (modifier of btn-main) */
+.btn-main.btn-send {
+    width: 100%;
+}
+
+/* btn-read */
+.btn-read {
+    padding: 12px 22px;
+    color: var(--beigewhite);
+    background-color: var(--red);
+}
+
+.btn-read:hover {
+    background-color: var(--hover-red);
+}
+
+/* btn-locate (guide label: btn-location) */
+.btn-location {
+    padding: 18px 22px;
+    color: var(--black);
+    background-color: var(--beigewhite);
+}
+
+.btn-location:hover {
+    background-color: var(--hover-yellow);
 }
