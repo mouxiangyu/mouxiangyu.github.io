@@ -65,24 +65,51 @@
 
     /* Tablet — 1278px */
     @media (max-width: 1278px) {
+        :root {
+            --hero-title-size: 134px;
+            --hero-title-line-height: 121px;
+            --subhero-title-size: 38px;
+            --subhero-title-line-height: 62px;
+            --section-title-size: 36px;
+            --section-title-line-height: 53px;
+            --section-subtitle-line-height: 1.16px;
+            --element-title-size: 36px;
+            --element-title-line-height: 40px;
+            --menu-title-size: 28px;
+            --menu-title-line-height: 39px;
+            --menu-item-size: 20px;
+            --footer-title-size: 171px;
+            --footer-title-line-height: 232px;
+            --footer-subtitle-size: 28px;
+            --footer-subtitle-line-height: 31px;
+            --location-title-size: 44px;
+            --location-decor-size: 134px;
+        }
+    }
 
-        --hero-title-size: 134px;
-        --hero-title-line-height: 121px;
-        --subhero-title-size: 38px;
-        --subhero-title-line-height: 62px;
-        --section-title-size: 36px;
-        --section-title-line-height: 53px;
-        --section-subtitle-line-height: 1.16px;
-        --element-title-size: 36px;
-        --element-title-line-height: 40px;
-        --menu-title-size: 28px;
-        --menu-title-line-height: 39px;
-        --menu-item-size: 20px;
-        --footer-title-size: 171px;
-        --footer-title-line-height: 232px;
-        --footer-subtitle-size: 28px;
-        --footer-subtitle-line-height: 31px;
-        --location-title-size: 44px;
-        --location-decor-size: 134px;
+
+    /* Mobile — 766px */
+    @media (max-width: 766px) {
+        :root {
+            --hero-title-size: 100px;
+            --hero-title-line-height: 90px;
+            --subhero-title-size: 36px;
+            --subhero-title-line-height: 62px;
+            --section-title-size: 26px;
+            --section-title-line-height: 53px;
+            --section-subtitle-line-height: 1.04px;
+            --element-title-size: 31px;
+            --element-title-line-height: 35px;
+            --menu-title-size: 19px;
+            --menu-title-line-height: 39px;
+            --menu-item-size: 19px;
+            --footer-title-size: 100px;
+            --footer-title-line-height: 143px;
+            --footer-subtitle-size: 26px;
+            --footer-subtitle-line-height: 28px;
+            --location-title-size: 44px;
+            --location-decor-size: 100px;
+            --location-info-size: 17px;
+        }
     }
 }
