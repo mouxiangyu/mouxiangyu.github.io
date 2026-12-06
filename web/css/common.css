@@ -45,6 +45,9 @@
     --subhero-title-line-height: 62px;
     --section-subtitle-size: 14px;
     --section-subtitle-line-height: 14px;
+    /* section-highlight */
+    --section-highlight-title-size: 57px;
+    --section-highlight-title-line-height: 62px;
     --element-title-size: 47px;
     --element-title-line-height: 53px;
     --menu-title-size: 35px;
@@ -73,7 +76,10 @@
         --subhero-title-line-height: 62px;
         --section-title-size: 36px;
         --section-title-line-height: 53px;
-        --section-subtitle-line-height: 1.16px;
+        --section-subtitle-letter-spacing: 1.16px;
+        /* section-highlight */
+        --section-highlight-title-size: 36px;
+        --section-highlight-title-line-height: 53px;
         --element-title-size: 36px;
         --element-title-line-height: 40px;
         --menu-title-size: 28px;
@@ -98,7 +104,10 @@
         --subhero-title-line-height: 62px;
         --section-title-size: 26px;
         --section-title-line-height: 53px;
-        --section-subtitle-line-height: 1.04px;
+        --section-subtitle-letter-spacing: 1.04px;
+        /* section-highlight */
+        --section-highlight-title-size: 26px;
+        --section-highlight-title-line-height: 53px;
         --element-title-size: 31px;
         --element-title-line-height: 35px;
         --menu-title-size: 19px;
@@ -120,6 +129,8 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+
 
 /* === BUTTONS === */
 .btn-main,
