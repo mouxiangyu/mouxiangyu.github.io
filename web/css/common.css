@@ -359,7 +359,7 @@ header {
 }
 
 .infobar a {
-    color: var(--white);
+    color: var(--dark);
     text-decoration: none;
     transition: var(--transition);
 }
@@ -388,7 +388,7 @@ header {
 
 .contact-number p {
     font-family: var(--lilita);
-    color: var(--white);
+    color: var(--dark);
     font-size: 16px;
 }
 
