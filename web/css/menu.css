@@ -1,6 +1,6 @@
 .section-title.page-title {
     text-align: center;
-    padding: 80px 80px 60px;
+    padding: 100px 60px;
 }
 
 .menu-line {
@@ -35,8 +35,7 @@
 /* === MAIN DISHES === */
 .main-dishes {
     display: flex;
-    gap: 48px;
-    align-items: flex-start;
+    gap: 100px;
     padding: 0 80px 100px;
 }
 
@@ -68,4 +67,32 @@
 
 .main-dishes .price {
     color: var(--dark);
+}
+
+/* === TRUCK FAVORITES === */
+.truck-favorites {
+    padding: 0 80px 100px;
+}
+
+.truck-favorites .menu-title {
+    margin-bottom: 24px;
+}
+
+.favorites-container {
+    margin-top: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 48px;
+}
+
+.dish-icon {
+    min-width: 48%;
+    align-items: center;
+    padding: 28px 0;
+    border-bottom: 1px solid var(--dark);
+}
+
+/* === PHOTO BREAK === */
+.photo-break img {
+    width: 100%;
 }
