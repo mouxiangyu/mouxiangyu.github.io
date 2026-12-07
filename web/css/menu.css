@@ -96,3 +96,147 @@
 .photo-break img {
     width: 100%;
 }
+
+/* === WRAPS & TACOS === */
+.wraps-tacos {
+    display: flex;
+    gap: 60px;
+    padding: 100px 80px;
+    background-color: var(--dark);
+}
+
+.wraps-tacos-content {
+    display: flex;
+    gap: 40px;
+    align-self: stretch;
+    flex: 1;
+}
+
+/* === WRAPS & TACOS === */
+.wraps-tacos {
+    display: flex;
+    gap: 60px;
+    padding: 100px 80px;
+    background-color: var(--dark);
+}
+
+
+/* === DRINKS === */
+.drinks {
+    padding: 100px 150px;
+}
+
+.drinks-panel {
+    padding: 90px 150px;
+    background: url('../images/menu drinks bg.png') center / cover no-repeat;
+}
+
+.drinks-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.drinks-heading .element-title {
+    color: var(--white);
+}
+
+.drinks-line {
+    flex: 1;
+    max-width: 120px;
+    height: 0;
+    border: none;
+    border-top: 2px solid var(--white);
+}
+
+.drinks-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.drink-card {
+    width: 48%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 220px;
+    padding: 24px;
+    border: 1px solid var(--white);
+    border-radius: 24px;
+}
+
+.drink-card .menu-item,
+.drink-card .price {
+    color: var(--white);
+}
+
+.drink-card p {
+    color: var(--beigewhite);
+}
+
+.drink-card .price {
+    margin-left: auto;
+    margin-top: 24px;
+}
+
+/* === SNACKS & SIDES === */
+.snacks-sides {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    padding: 100px 80px;
+    background-color: var(--beige);
+}
+
+.snacks-card {
+    flex: 1;
+    max-width: 560px;
+    padding: 48px 40px;
+    background-color: var(--beigewhite);
+}
+
+.snacks-intro {
+    margin: 16px 0 28px;
+    color: var(--gray);
+}
+
+.snacks-card .dish-list {
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+}
+
+.menu-item.highlight {
+    color: var(--yellow);
+}
+
+.snacks-images {
+    position: relative;
+    flex: 1;
+    height: 640px;
+}
+
+.snacks-img-burger,
+.snacks-img-fries {
+    position: absolute;
+    object-fit: cover;
+}
+
+.snacks-img-fries {
+    top: 0;
+    right: 0;
+    width: 55%;
+    height: 60%;
+}
+
+.snacks-img-burger {
+    bottom: 0;
+    left: 0;
+    width: 45%;
+    height: 66%;
+}
