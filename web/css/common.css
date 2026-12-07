@@ -329,3 +329,137 @@ p,
 .btn-location:hover {
     background-color: var(--hover-yellow);
 }
+
+/* nav bar*/
+header {
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 24px 5%;
+}
+
+.logo img {
+    display: block;
+    width: 180px;
+    height: auto;
+}
+
+.infobar {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.infobar .menu-item {
+    font-size: 14px;
+    line-height: 1;
+}
+
+.infobar a {
+    color: var(--white);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.infobar a:hover {
+    color: var(--yellow);
+}
+
+.contactgrp,
+.contact-number {
+    display: flex;
+    align-items: center;
+}
+
+.contactgrp {
+    gap: 20px;
+}
+
+.contact-number {
+    gap: 8px;
+}
+
+.contact-number img {
+    width: auto;
+}
+
+.contact-number p {
+    font-family: var(--lilita);
+    color: var(--white);
+    font-size: 16px;
+}
+
+.contact-btn a {
+    display: block;
+    padding: 10px 20px;
+    background-color: var(--yellow);
+    color: var(--white);
+    font-family: var(--lilita);
+    font-size: 14px;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.contact-btn a:hover {
+    background-color: var(--hover-yellow);
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/*footer*/
+footer {
+    display: flex;
+    width: auto;
+    height: 797px;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 52px 54px;
+    background-color: var(--brown);
+}
+
+.footer-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0px;
+}
+
+.footer-logo img {
+    display: block;
+    width: 279px;
+    height: auto;
+}
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.footer-socials img {
+    display: block;
+    width: auto;
+    height: 43px;
+}
+
+.footer-text {
+    text-align: center;
+}
+
+.footer-text p {
+    color: var(--white);
+    font-size: var(--paragraph-size);
+    line-height: 2;
+}
+
+.footer-title h1 {
+    font-size: var(--footer-title-size);
+    font-weight: var(--font-weight);
+    line-height: var(--footer-title-line-height);
+    text-align: center;
+}
