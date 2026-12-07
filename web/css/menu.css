@@ -1,0 +1,71 @@
+.section-title.page-title {
+    text-align: center;
+    padding: 80px 80px 60px;
+}
+
+.menu-line {
+    border: none;
+    border-top: 1px solid var(--dark);
+    margin-bottom: 2px;
+}
+
+/* one dish row */
+.dish {
+    display: flex;
+    gap: 24px;
+}
+
+.dish-info {
+    flex: 1;
+}
+
+.dish-info p {
+    margin-top: 6px;
+}
+
+/* price: same size as .menu-item, color depends on section */
+.price {
+    font-family: var(--lilita);
+    font-weight: var(--font-weight);
+    font-size: var(--menu-item-size);
+    line-height: var(--menu-item-line-height);
+    color: var(--red);
+}
+
+/* === MAIN DISHES === */
+.main-dishes {
+    display: flex;
+    gap: 48px;
+    align-items: flex-start;
+    padding: 0 80px 100px;
+}
+
+.main-dishes-images {
+    display: flex;
+    flex: 1;
+    gap: 12px;
+}
+
+.main-dishes-images img {
+    width: 100%;
+}
+
+.main-dishes-list {
+    flex: 1;
+    padding-top: 90px;
+}
+
+.main-dishes-list .menu-title {
+    margin-bottom: 24px;
+}
+
+.main-dishes-list .dish-list {
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+}
+
+.main-dishes .price {
+    color: var(--dark);
+}
