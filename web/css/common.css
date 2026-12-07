@@ -53,6 +53,8 @@
     /* section-highlight */
     --section-highlight-title-size: 57px;
     --section-highlight-title-line-height: 62px;
+
+    /* element-title */
     --element-title-size: 47px;
     --element-title-line-height: 53px;
 
@@ -166,7 +168,7 @@ p,
 .element-title,
 .menu-title,
 .menu-item,
-.section-footer-title,
+.footer-title,
 .footer-subtitle,
 .location-title,
 .location-decor-title,
@@ -233,8 +235,8 @@ p,
     color: var(--dark);
 }
 
-/* H1 section-footer-title */
-.section-footer-title {
+/* H1 footer-title */
+.footer-title {
     font-size: var(--footer-title-size);
     line-height: var(--footer-title-line-height);
     color: var(--yellow);
