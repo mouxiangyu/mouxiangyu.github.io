@@ -1,6 +1,6 @@
 .section-title.page-title {
     text-align: center;
-    padding: 100px 60px;
+    padding: 150px 80px;
 }
 
 .menu-line {
@@ -46,16 +46,18 @@
     display: flex;
     gap: 100px;
     padding: 0 80px 100px;
+
 }
 
 .main-dishes-images {
     display: flex;
     flex: 1;
     gap: 12px;
+    min-width: 0;
 }
 
 .main-dishes-images img {
-    width: 100%;
+    flex: 1;
 }
 
 .main-dishes-list {
@@ -102,12 +104,9 @@
 }
 
 /* === PHOTO BREAK === */
-.photo-break {
-    margin-bottom: 0px;
-}
-
 .photo-break img {
-    flex: 1;
+    display: block;
+    width: 100%;
 }
 
 /* === WRAPS & TACOS === */
@@ -148,7 +147,6 @@
     border-left: 2px solid var(--white);
     color: var(--white);
     text-align: center;
-    white-space: nowrap;
 }
 
 .wraps-tacos .dish-list {
@@ -313,4 +311,117 @@
 
 .cta-banner .section-title {
     color: var(--white);
+}
+
+@media (max-width: 1278px) {
+
+    /* === PAGE TITLE === */
+    .section-title.page-title {
+        padding: 80px 40px;
+    }
+
+    /* === MAIN DISHES === */
+    .main-dishes {
+        gap: 30px;
+        padding: 0 40px 80px;
+    }
+
+    /* fix: images were wider than their column and overlapped the list */
+    .main-dishes-images {
+        min-width: 0;
+    }
+
+    .main-dishes-images img {
+        flex: 1;
+        min-width: 0;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .main-dishes-list {
+        min-width: 0;
+        padding-top: 60px;
+    }
+
+    /* === TRUCK FAVORITES === */
+    .truck-favorites {
+        padding: 0 40px 80px;
+    }
+
+    .favorites-container {
+        gap: 0 30px;
+    }
+
+    .dish-icon {
+        width: calc(100% / 2 - 15px);
+    }
+
+    .photo-break {
+        display: none;
+    }
+
+    .wraps-tacos {
+        align-items: center;
+        gap: 30px;
+        padding: 70px 40px;
+        background:
+            linear-gradient(rgb(42 32 29 / 85%), rgb(42 32 29 / 85%)),
+            url('../images/potato wedges bg.png');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .wraps-tacos-content {
+        gap: 24px;
+    }
+
+    .wraps-tacos .dish-list {
+        gap: 40px;
+    }
+
+    .wraps-tacos-image {
+        width: 38%;
+        height: 520px;
+    }
+
+    /* === DRINKS === */
+    .drinks {
+        padding: 100px 40px;
+    }
+
+    .drinks-panel {
+        padding: 70px 50px;
+    }
+
+    /* === SNACKS & SIDES ===
+       Collage turns into two images side by side. */
+    .snacks-sides {
+        gap: 60px;
+        padding: 40px;
+    }
+
+    .snacks-card {
+        max-width: none;
+        padding: 60px 30px;
+    }
+
+    .snacks-images {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        height: auto;
+    }
+
+    .snacks-img-burger,
+    .snacks-img-fries {
+        position: static;
+        width: 50%;
+    }
+
+    /* === CALL TO ACTION BANNER === */
+    .cta-banner {
+        min-height: 480px;
+        padding: 40px;
+    }
 }
