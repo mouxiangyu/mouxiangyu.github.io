@@ -16,7 +16,7 @@
 }
 
 .dish-info {
-    flex: 1;
+    flex: 3;
 }
 
 .dish-info p {
@@ -30,6 +30,15 @@
     font-size: var(--menu-item-size);
     line-height: var(--menu-item-line-height);
     color: var(--red);
+}
+
+.dish-img {
+    flex: 1;
+}
+
+.dish-price {
+    flex: 1;
+    text-align: right;
 }
 
 /* === MAIN DISHES === */
@@ -86,15 +95,19 @@
 }
 
 .dish-icon {
-    min-width: 48%;
+    width: calc(100% / 2 - calc(30px / 1));
     align-items: center;
     padding: 28px 0;
     border-bottom: 1px solid var(--dark);
 }
 
 /* === PHOTO BREAK === */
+.photo-break {
+    margin-bottom: 0px;
+}
+
 .photo-break img {
-    width: 100%;
+    flex: 1;
 }
 
 /* === WRAPS & TACOS === */
@@ -118,6 +131,47 @@
     gap: 60px;
     padding: 100px 80px;
     background-color: var(--dark);
+}
+
+.wraps-tacos-content {
+    display: flex;
+    gap: 40px;
+    align-self: stretch;
+    flex: 1;
+}
+
+/* vertical title with a line on its right */
+.wraps-tacos .vertical-title {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    padding-left: 24px;
+    border-left: 2px solid var(--white);
+    color: var(--white);
+    text-align: center;
+    white-space: nowrap;
+}
+
+.wraps-tacos .dish-list {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 56px;
+}
+
+.wraps-tacos .menu-item,
+.wraps-tacos .price {
+    color: var(--white);
+}
+
+.wraps-tacos .dish-info p {
+    color: var(--beigewhite);
+}
+
+.wraps-tacos-image {
+    width: 40%;
+    height: 780px;
+    object-fit: cover;
 }
 
 
@@ -161,7 +215,7 @@
 }
 
 .drink-card {
-    width: 48.6%;
+    width: calc(100% / 2 - calc(30px / 2));
     display: flex;
     flex-direction: column;
     justify-content: space-between;

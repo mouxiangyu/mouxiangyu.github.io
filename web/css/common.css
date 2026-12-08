@@ -152,8 +152,7 @@ body {
     background-color: var(--beigewhite);
 }
 
-p,
-.paragraph {
+p {
     font-family: var(--rubik);
     font-size: var(--paragraph-size);
     color: var(--gray);
