@@ -1,214 +1,179 @@
-/*header css*/
-
-header {
-    top: 0;
-    z-index: 1000;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-    padding: 24px 5%;
-}
-
-.logo img {
-    display: block;
-    width: 180px;
-    height: auto;
-}
-
-.infobar {
-    display: flex;
-    align-items: center;
-    gap: 24px;
-}
-
-.infobar .menu-item {
-    font-size: 14px;
-    line-height: 1;
-}
-
-.infobar a {
-    color: var(--white);
-    text-decoration: none;
-    transition: var(--transition);
-}
-
-.infobar a:hover {
-    color: var(--yellow);
-}
-
-.contactgrp,
-.contact-number {
-    display: flex;
-    align-items: center;
-}
-
-.contactgrp {
-    gap: 20px;
-}
-
-.contact-number {
-    gap: 8px;
-}
-
-.contact-number img {
-    width: auto;
-}
-
-.contact-number p {
-    font-family: var(--lilita);
-    color: var(--white);
-    font-size: 16px;
-}
-
-.contact-btn a {
-    display: block;
-    padding: 10px 20px;
-    background-color: var(--yellow);
-    color: var(--white);
-    font-family: var(--lilita);
-    font-size: 14px;
-    text-decoration: none;
-    transition: var(--transition);
-}
-
-.contact-btn a:hover {
-    background-color: var(--hover-yellow);
-}
-
-.menu-toggle {
-    display: none;
-}
-
 /*main page css*/
 
 .mainpage {
+    position: relative;
     width: 100%;
-    margin-top: -100px;
-    padding-top: 100px;
+    height: 1000px;
     background-image: url(../images/home\ bg.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
+    padding: 80px 0;
 }
 
-/*header media query*/
-
-@media (max-width: 800px) {
-    header {
-        flex-wrap: wrap;
-        padding: 20px 5%;
-    }
-
-    .infobar {
-        order: 1;
-        width: 100%;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 14px 20px;
-    }
-
-    .contactgrp {
-        margin-left: auto;
-    }
-}
-
-@media (max-width: 520px) {
-    header {
-        gap: 16px;
-        padding: 16px 5%;
-    }
-
-    .logo img {
-        width: 145px;
-    }
-
-    .contactgrp {
-        display: none;
-    }
-
-    .infobar {
-        justify-content: flex-start;
-        gap: 12px 16px;
-    }
-}
-
-/*footer css*/
-
-footer {
-    display: flex;
-    width: auto;
-    height: 797px;
-    flex-direction: column;
-    justify-content: space-between;
-    padding: 52px 54px;
-    background-color: var(--brown);
-}
-
-.footer-topbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0px;
-}
-
-.footer-logo img {
-    display: block;
-    width: 279px;
+.home-burger,
+.home-fries {
+    position: absolute;
+    z-index: 0;
+    width: 280px;
     height: auto;
 }
 
-.footer-socials {
+.home-burger {
+    top: 190px;
+    right: 18%;
+    transform: rotate(22deg);
+}
+
+.home-fries {
+    top: 395px;
+    left: 11.5%;
+    transform: rotate(10deg);
+}
+
+.hero-text {
+    position: relative;
+    z-index: 1;
+    padding: 190px 0;
+    text-align: center;
     display: flex;
-    align-items: center;
-    gap: 80px;
-}
-
-.footer-socials img {
-    display: block;
-    width: auto;
-    height: 43px;
-}
-
-.footer-text {
-    text-align: center;
-}
-
-.footer-text p {
-    color: var(--white);
-    font-size: var(--paragraph-size);
-    line-height: 2;
-}
-
-.footer-title h1 {
-    color: var(--yellow);
+    flex-direction: column;
+    gap: 60px;
     font-family: var(--lilita);
-    font-size: var(--footer-title-size);
-    font-weight: var(--font-weight);
-    line-height: var(--footer-title-line-height);
+}
+
+.hero-text h1 {
+    color: var(--white);
+    font-size: var(--hero-title-size);
+    line-height: var(--hero-title-line-height);
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.hero-text h2 {
+    color: var(--white);
+    font-size: var(--subhero-title-size);
+    line-height: var(--subhero-title-line-height);
+}
+
+.checker-dark {
+    display: block;
+    width: 100%;
+}
+
+.running-banner-text {
+    background-color: var(--brown);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 135px;
+    overflow: hidden;
+}
+
+.running-banner-track {
+    display: flex;
+}
+
+.running-banner-group {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 30px;
+    padding: 0 28px;
+}
+
+.running-banner-text p {
+    font-family: var(--lilita);
+    color: var(--white);
+    font-size: 70px;
+}
+
+.street-cuisine {
+    background-color: var(--beigewhite);
+    padding: 126px 24px 115px;
+}
+
+.street-cuisine-title {
+    margin: 0 auto 42px;
     text-align: center;
 }
 
-@media (max-width: 520px) {
-    footer {
-        min-height: 320px;
-        padding: 32px 5% 16px;
+.street-cuisine-title h3 {
+    margin-bottom: 30px;
+    color: var(--dark);
+    font-family: var(--lilita);
+    font-size: 11px;
+    line-height: 1;
+}
+
+.street-cuisine-title h1 {
+    max-width: 500px;
+    margin: 0 auto;
+    color: var(--dark);
+    font-family: var(--lilita);
+    font-size: 42px;
+    line-height: 1.12;
+}
+
+.street-cuisine-food {
+    display: flex;
+    gap: 22px;
+    width: 846px;
+    margin: 0 auto;
+}
+
+.street-cuisine-food>div {
+    flex: 1;
+    min-height: 304px;
+    padding: 72px 28px 30px;
+    border: 1px solid var(--outline);
+    text-align: center;
+}
+
+.stc-food-icon {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 16px;
+}
+
+.stc-food-icon img {
+    display: block;
+}
+
+.stc-food-text h2 {
+    margin-bottom: 14px;
+    color: var(--dark);
+    font-family: var(--lilita);
+    font-size: 18px;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+.stc-food-text p {
+    max-width: 210px;
+    margin: 0 auto;
+    color: var(--gray);
+    font-family: var(--rubik);
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+@media (max-width: 894px) {
+    .street-cuisine-food {
+        width: 100%;
+    }
+}
+
+@media (max-width: 720px) {
+    .street-cuisine {
+        padding: 80px 20px;
     }
 
-    .footer-logo img {
-        width: 120px;
+    .street-cuisine-title h1 {
+        font-size: 34px;
     }
 
-    .footer-socials {
-        gap: 16px;
-    }
-
-    .footer-socials img {
-        width: 18px;
-        height: 18px;
-    }
-
-    .footer-title h1 {
-        font-size: 13vw;
+    .street-cuisine-food {
+        flex-direction: column;
     }
 }
