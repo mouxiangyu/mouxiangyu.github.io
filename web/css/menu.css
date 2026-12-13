@@ -313,6 +313,11 @@
     color: var(--white);
 }
 
+
+/* ==========================================================================
+   TABLET — 1278px
+   ========================================================================== */
+
 @media (max-width: 1278px) {
 
     /* === PAGE TITLE === */
@@ -423,5 +428,159 @@
     .cta-banner {
         min-height: 480px;
         padding: 40px;
+    }
+}
+
+
+/* ==========================================================================
+   MOBILE — 766px
+   ========================================================================== */
+@media (max-width: 766px) {
+
+    /* === PAGE TITLE === */
+    .section-title.page-title {
+        padding: 40px 20px;
+    }
+
+    /* === MAIN DISHES ===*/
+    .main-dishes {
+        flex-direction: column;
+        gap: 40px;
+        padding: 0 20px 60px;
+    }
+
+    .main-dishes-images {
+        flex: none;
+        width: 100%;
+    }
+
+    .main-dishes-images img {
+        height: auto;
+        aspect-ratio: 3 / 5;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .main-dishes-list {
+        flex: none;
+        width: 100%;
+        padding-top: 0;
+    }
+
+    /* === TRUCK FAVORITES ===*/
+    .truck-favorites {
+        padding: 0 20px 60px;
+    }
+
+    .favorites-container {
+        gap: 0;
+    }
+
+    .dish-icon {
+        width: 100%;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 12px 24px;
+        padding: 24px 0;
+    }
+
+    .dish-img {
+        flex: none;
+        width: 100%;
+    }
+
+    /* === PHOTO BREAK + WRAPS & TACOS ===
+       The section becomes a centered card with the taco photo as its
+       dark background. The separate taco image is hidden. */
+    .wraps-tacos {
+        margin: 90px 50px;
+        background:
+            linear-gradient(rgb(42 32 29 / 80%), rgb(42 32 29 / 80%)),
+            url('../images/taco bg.png');
+        background-position: center;
+        background-size: cover;
+    }
+
+    .wraps-tacos-content {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    /* title goes horizontal with the line underneath */
+    .wraps-tacos .vertical-title {
+        writing-mode: horizontal-tb;
+        transform: none;
+        padding: 0 0 16px;
+        border-left: none;
+        border-bottom: 2px solid var(--white);
+    }
+
+    .wraps-tacos .dish-list {
+        gap: 32px;
+    }
+
+    .wraps-tacos-image {
+        display: none;
+    }
+
+    /* === DRINKS ===
+       Full-width background, cards stacked. */
+    .drinks {
+        padding: 0;
+    }
+
+    .drinks-panel {
+        padding: 120px 90px;
+    }
+
+    .drinks-line {
+        max-width: 60px;
+    }
+
+    .drinks-container {
+        gap: 20px;
+    }
+
+    .drink-card {
+        width: 100%;
+        min-height: 200px;
+    }
+
+    /* === SNACKS & SIDES ===
+       Card on top, the two images side by side underneath. */
+    .snacks-sides {
+        flex-direction: column;
+        gap: 0px;
+        padding: 80px 30px;
+    }
+
+    .snacks-card {
+        flex: none;
+        padding: 40px 24px;
+    }
+
+    .snacks-card .dish-list {
+        margin-top: 32px;
+    }
+
+    .snacks-images {
+        width: 100%;
+    }
+
+    .snacks-img-burger,
+    .snacks-img-fries {
+        min-width: 0;
+    }
+
+
+    /* === CALL TO ACTION BANNER ===*/
+
+    .cta-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-end;
+        gap: 24px;
+        min-height: 380px;
+        padding: 30px 20px;
     }
 }
