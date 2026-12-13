@@ -178,7 +178,8 @@
     margin-top: 30px;
 }
 
-.contact-form input {
+.contact-form input,
+.contact-form textarea {
     padding: 13px 14px;
     font-family: var(--rubik);
     font-size: var(--paragraph-size);
@@ -194,13 +195,11 @@
     color: var(--gray);
 }
 
-.contact-form input:focus {
-    border-color: var(--yellow);
-}
-
+.contact-form textarea,
 .contact-form input[name="message"] {
     height: 150px;
 }
+
 
 /* consent checkbox row */
 .form-consent {
