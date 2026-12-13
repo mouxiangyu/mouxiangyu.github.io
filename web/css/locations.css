@@ -71,3 +71,42 @@
     width: 100%;
     margin-top: 80px;
 }
+
+
+/* === 02. BERLIN === */
+
+.location-berlin {
+    display: flex;
+    align-items: center;
+    min-height: 710px;
+    padding: 0 80px;
+    background:
+        linear-gradient(to right, rgb(37 12 5 / 0%), rgb(37 12 5 / 90%)),
+        url('../images/bg berlin.jpg');
+    background-position: center;
+}
+
+.berlin-content {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* title and info sit on the right, the line runs the full width */
+.berlin-content .location-decor-title {
+    align-self: flex-end;
+}
+
+.berlin-content .location-line {
+    margin: 20px 0 50px;
+}
+
+.berlin-content .location-list {
+    align-self: flex-end;
+    width: 40%;
+}
+
+.location-berlin .location-info,
+.location-roma .location-info {
+    color: var(--white);
+}
