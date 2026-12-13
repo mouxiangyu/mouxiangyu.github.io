@@ -171,7 +171,8 @@ p {
 .footer-subtitle,
 .location-title,
 .location-decor-title,
-.location-info {
+.location-info,
+.location-label {
     font-family: var(--lilita);
     font-weight: var(--font-weight);
     text-transform: uppercase;
@@ -267,6 +268,12 @@ p {
     font-size: var(--location-info-size);
     line-height: var(--location-info-line-height);
     color: var(--dark);
+}
+
+.location-label {
+    font-size: var(--location-info-size);
+    line-height: var(--location-info-line-height);
+    color: var(--grey);
 }
 
 /* === BUTTONS === */

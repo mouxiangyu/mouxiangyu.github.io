@@ -1,3 +1,11 @@
+.infobar a {
+    color: var(--dark);
+}
+
+.contact-number p {
+    color: var(--dark);
+}
+
 .section-title.page-title {
     text-align: center;
     padding: 150px 80px;
