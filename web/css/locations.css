@@ -210,3 +210,62 @@
 .highlight-text {
     color: var(--yellow);
 }
+
+@media (max-width: 1278px) {
+
+    /* === PAGE INTRO === */
+    .locations-intro {
+        padding: 160px 80px 40px;
+    }
+
+    /* === 01. LONDON === */
+    .location-london {
+        padding: 40px 0 80px;
+    }
+
+    .location-card {
+        width: 86%;
+        padding: 50px 70px 70px;
+    }
+
+    .location-photo {
+        margin-top: 60px;
+    }
+
+    /* === 02. BERLIN === */
+    .location-berlin {
+        min-height: 600px;
+        padding: 0 50px;
+    }
+
+    .berlin-content .location-list {
+        width: 45%;
+    }
+
+    /* === 03. ROMA === */
+    .location-roma {
+        padding: 80px 70px;
+    }
+
+    .roma-panel {
+        gap: 50px;
+        min-height: 570px;
+        padding: 60px 70px;
+        border-radius: 150px;
+    }
+
+    .roma-photo {
+        height: 330px;
+    }
+
+    /* === CONTACT FORM === */
+    .contact-form-section {
+        min-height: 650px;
+        padding: 60px 70px;
+    }
+
+    .contact-form-card {
+        width: 45%;
+        padding: 30px 25px;
+    }
+}
