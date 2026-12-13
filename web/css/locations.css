@@ -110,3 +110,44 @@
 .location-roma .location-info {
     color: var(--white);
 }
+
+/* === 03. ROMA === */
+.location-roma {
+    padding: 100px;
+    background-color: var(--beige);
+}
+
+.roma-panel {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    width: 1150px;
+    min-height: 710px;
+    margin: 0 auto;
+    padding: 80px 100px;
+    border-radius: 200px;
+    background:
+        linear-gradient(rgb(0 20 30 / 60%), rgb(0 20 30 / 60%)),
+        url('../images/bg roma.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.roma-content {
+    flex: 1;
+}
+
+.roma-content .location-title {
+    color: var(--yellow);
+}
+
+.roma-content .location-line {
+    margin: 16px 0 40px;
+}
+
+.roma-photo {
+    flex: 1;
+    min-width: 0;
+    height: 400px;
+    object-fit: cover;
+}
