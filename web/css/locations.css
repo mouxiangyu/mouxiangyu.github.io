@@ -5,3 +5,69 @@
 .contact-number p {
     color: var(--dark);
 }
+
+.locations-intro {
+    padding: 200px 100px 50px;
+    /* top space keeps the text clear of the header */
+    background-color: var(--beige);
+}
+
+.locations-intro .section-title {
+    margin-top: 6px;
+}
+
+.location-tabs {
+    display: flex;
+    gap: 4px;
+    margin-top: 24px;
+}
+
+/* === SHARED LOCATION PARTS === */
+.location-list {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.location-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+
+/* small gray label above each value */
+.location-label {
+    line-height: 1;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.location-line {
+    height: 0;
+    border: none;
+    border-top: 1px solid var(--yellow);
+}
+
+/* === 01. LONDON === */
+.location-london {
+    padding: 40px 0 100px;
+    background-color: var(--beige);
+}
+
+.location-card {
+    width: 74%;
+    margin: 0 auto;
+    padding: 60px 80px 80px;
+    background-color: var(--beigewhite);
+}
+
+.location-card .location-title {
+    color: var(--yellow);
+    margin-bottom: 40px;
+}
+
+.location-photo {
+    width: 100%;
+    margin-top: 80px;
+}
