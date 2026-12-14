@@ -39,21 +39,11 @@
     display: flex;
     flex-direction: column;
     gap: 60px;
-    font-family: var(--lilita);
 }
 
 .hero-text h1 {
-    color: var(--white);
-    font-size: var(--hero-title-size);
-    line-height: var(--hero-title-line-height);
     max-width: 950px;
     margin: 0 auto;
-}
-
-.hero-text h2 {
-    color: var(--white);
-    font-size: var(--subhero-title-size);
-    line-height: var(--subhero-title-line-height);
 }
 
 .checker-dark {
@@ -90,7 +80,7 @@
 
 .street-cuisine {
     background-color: var(--beigewhite);
-    padding: 126px 24px 115px;
+    padding: 126px 24px;
 }
 
 .street-cuisine-title {
@@ -100,32 +90,24 @@
 
 .street-cuisine-title h3 {
     margin-bottom: 30px;
-    color: var(--dark);
-    font-family: var(--lilita);
-    font-size: 11px;
-    line-height: 1;
 }
 
 .street-cuisine-title h1 {
-    max-width: 500px;
+    max-width: 550px;
     margin: 0 auto;
-    color: var(--dark);
-    font-family: var(--lilita);
-    font-size: 42px;
-    line-height: 1.12;
 }
 
 .street-cuisine-food {
     display: flex;
-    gap: 22px;
-    width: 846px;
+    gap: 29px;
+    max-width: 1098px;
     margin: 0 auto;
 }
 
 .street-cuisine-food>div {
     flex: 1;
-    min-height: 304px;
-    padding: 72px 28px 30px;
+    min-height: 360px;
+    padding: 72px 52px;
     border: 1px solid var(--outline);
     text-align: center;
 }
@@ -142,41 +124,15 @@
 
 .stc-food-text h2 {
     margin-bottom: 14px;
-    color: var(--dark);
-    font-family: var(--lilita);
-    font-size: 18px;
-    line-height: 1.2;
-    text-transform: uppercase;
 }
 
 .stc-food-text p {
-    max-width: 210px;
     margin: 0 auto;
     color: var(--gray);
     font-family: var(--rubik);
-    font-size: 13px;
-    line-height: 1.55;
+    font-size: var(--paragraph-size);
 }
 
-@media (max-width: 894px) {
-    .street-cuisine-food {
-        width: 100%;
-    }
-}
-
-@media (max-width: 720px) {
-    .street-cuisine {
-        padding: 80px 20px;
-    }
-
-    .street-cuisine-title h1 {
-        font-size: 34px;
-    }
-
-    .street-cuisine-food {
-        flex-direction: column;
-    }
-}
 
 /* experience food */
 .experience-food {
@@ -202,19 +158,11 @@
 
 .experience-text h3 {
     margin-bottom: 18px;
-    color: var(--dark);
-    font-family: var(--lilita);
-    font-size: var(--section-subtitle-size);
-    line-height: var(--section-subtitle-line-height);
 }
 
 .experience-text h1 {
     max-width: 500px;
     margin-bottom: 18px;
-    color: var(--dark);
-    font-family: var(--lilita);
-    font-size: var(--section-title-size);
-    line-height: var(--section-title-line-height);
 }
 
 .experience-text p {
@@ -232,53 +180,6 @@
     bottom: -260px;
 }
 
-@media (max-width: 894px) {
-    .experience-food {
-        min-height: 460px;
-    }
-
-    .experience-text {
-        padding: 82px 32px 170px;
-    }
-
-    .experience-text h1 {
-        font-size: 34px;
-    }
-
-    .experience-decor {
-        width: 220px;
-        right: 3%;
-        bottom: -100px;
-    }
-}
-
-@media (max-width: 720px) {
-    .experience-food {
-        grid-template-columns: 1fr;
-        min-height: 0;
-        padding-bottom: 190px;
-    }
-
-    .experience-img {
-        height: 260px;
-    }
-
-    .experience-text {
-        max-width: none;
-        padding: 70px 24px 20px;
-    }
-
-    .experience-text h1 {
-        max-width: 360px;
-        font-size: 34px;
-    }
-
-    .experience-decor {
-        width: 210px;
-        right: 3%;
-        bottom: -85px;
-    }
-}
 
 /* explore us */
 .explore-us {
@@ -298,21 +199,8 @@
 
 .explore-us-title h1 {
     max-width: 831px;
-    font-family: var(--lilita);
-    font-weight: var(--font-weight);
 }
 
-.explore-us-text-dark {
-    color: var(--dark);
-    font-size: var(--section-title-size);
-    line-height: var(--section-title-line-height);
-}
-
-.explore-us-text-red {
-    color: var(--red);
-    font-size: var(--section-highlight-title-size);
-    line-height: var(--section-highlight-title-line-height);
-}
 
 .explore-us-text>p {
     position: absolute;
@@ -338,10 +226,6 @@
     margin-bottom: 41px;
     padding-bottom: 37px;
     border-bottom: 3px double var(--dark);
-    color: var(--dark);
-    font-family: var(--lilita);
-    font-size: var(--menu-title-size);
-    line-height: var(--menu-title-line-height);
 }
 
 .explore-menu-foods {
@@ -370,66 +254,11 @@
     justify-content: space-between;
 }
 
-.mf-title-price h3 {
-    color: var(--dark);
-    font-family: var(--lilita);
-    font-size: var(--menu-item-size);
-    line-height: var(--menu-item-line-height);
-}
-
 .menu-food-text p {
     margin-top: 8px;
     font-size: var(--paragraph-size);
 }
 
-@media (max-width: 894px) {
-    .explore-us {
-        padding: 70px 32px 60px;
-    }
-
-    .explore-us-text {
-        grid-template-columns: minmax(0, 1fr) 300px;
-        column-gap: 40px;
-    }
-
-    .explore-us-menu {
-        column-gap: 30px;
-    }
-}
-
-@media (max-width: 720px) {
-    .explore-us {
-        padding: 58px 24px 48px;
-    }
-
-    .explore-us-text {
-        grid-template-columns: 1fr;
-        row-gap: 24px;
-    }
-
-    .explore-us-title h1 {
-        max-width: 420px;
-    }
-
-    .explore-us-text>p {
-        position: static;
-        max-width: 420px;
-    }
-
-    .explore-us-menu {
-        flex-direction: column;
-        gap: 36px;
-    }
-
-    .explore-menu-foods {
-        gap: 14px;
-    }
-
-    .explore-menu-foods>img {
-        width: 54px;
-        height: 54px;
-    }
-}
 
 .serving-fresh {
     display: flex;
@@ -440,6 +269,7 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    width: 100%;
 }
 
 .serving-fresh-grp {
@@ -452,10 +282,6 @@
 }
 
 .serving-fresh-grp h1 {
-    color: var(--dark);
-    font-family: var(--lilita);
-    font-size: var(--element-title-size);
-    line-height: var(--element-title-line-height);
     max-width: 324px;
 }
 
@@ -467,20 +293,6 @@
 .serving-fresh-grp .our-menu {
     align-self: flex-start;
     margin-top: 117px;
-}
-
-
-@media (max-width: 720px) {
-    .serving-fresh {
-        justify-content: center;
-        min-height: 380px;
-        padding: 32px 20px;
-    }
-
-    .serving-fresh-grp {
-        width: min(100%, 300px);
-        min-height: 310px;
-    }
 }
 
 .checker-red {
@@ -524,9 +336,6 @@
 
 .hr-title-text h1 {
     color: var(--white);
-    font-family: var(--lilita);
-    font-size: var(--section-title-size);
-    line-height: var(--section-title-line-height);
 }
 
 .hr-title-text-middle {
@@ -567,6 +376,8 @@
     transform: translate(-50%, -50%);
 }
 
+
+
 .hr-reviews-text {
     padding-top: 23px;
 }
@@ -591,9 +402,6 @@
 
 .hr-name-location h2 {
     color: var(--white);
-    font-family: var(--lilita);
-    font-size: 19px;
-    font-weight: 100;
 }
 
 .hr-name-location p {
@@ -608,65 +416,18 @@
 .home-reviews-content>h1 {
     margin-top: 180px;
     color: var(--white);
-    font-family: var(--lilita);
-    font-size: var(--footer-title-size);
-    line-height: var(--footer-title-line-height);
-    text-align: center;
     white-space: nowrap;
+    text-align: center;
 }
 
-@media (max-width: 894px) {
-    .home-reviews-content {
-        padding-top: 80px;
-    }
 
-    .hr-reviews-group {
-        gap: 16px;
-    }
-
-    .home-reviews-content>h1 {
-        margin-top: 100px;
-    }
-}
-
-@media (max-width: 720px) {
-    .home-reviews-content {
-        width: calc(100% - 40px);
-        padding-top: 56px;
-    }
-
-    .hr-title {
-        gap: 10px;
-        margin-bottom: 32px;
-    }
-
-    .hr-truck-icon {
-        flex-basis: 32px;
-        width: 32px;
-        height: 32px;
-    }
-
-    .hr-title-text h1 {
-        font-size: var(--menu-title-size);
-    }
-
-    .hr-reviews-group {
-        flex-direction: column;
-        gap: 36px;
-    }
-
-    .home-reviews-content>h1 {
-        margin-top: 70px;
-        font-size: var(--footer-title-size);
-        white-space: normal;
-    }
-}
 
 .london {
     background-image: url(../images/london.png);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
+    width: 100%;
 }
 
 .berlin {
@@ -674,6 +435,7 @@
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
+    width: 100%;
 }
 
 .rome {
@@ -681,6 +443,7 @@
     background-position: center;
     background-size: contain;
     background-repeat: no-repeat;
+    width: 100%;
 }
 
 .home-truck-locations {
@@ -696,18 +459,8 @@
 
 .truck-locate-title h4 {
     margin-bottom: 12px;
-    color: var(--dark);
-    font-family: var(--lilita);
-    font-size: var(--section-subtitle-size);
-    line-height: var(--section-subtitle-line-height);
 }
 
-.truck-locate-title h1 {
-    color: var(--dark);
-    font-family: var(--lilita);
-    font-size: var(--section-title-size);
-    line-height: var(--section-title-line-height);
-}
 
 .locations-group {
     position: relative;
@@ -736,9 +489,6 @@
 .truck-stop-text h2 {
     margin-bottom: 34px;
     color: var(--white);
-    font-family: var(--lilita);
-    font-size: var(--element-title-size);
-    line-height: var(--element-title-line-height);
 }
 
 .truck-stop-infos {
@@ -761,9 +511,6 @@
 
 .truck-stop-infos p {
     color: var(--white);
-    font-family: var(--rubik);
-    font-size: var(--location-info-size);
-    line-height: var(--location-info-line-height);
 }
 
 .truck-stop-text.london {
@@ -803,8 +550,6 @@
 
 .truck-stop-text.rome h2 {
     margin-bottom: 18px;
-    font-size: var(--hero-title-size);
-    line-height: var(--hero-title-line-height);
 }
 
 .rome-divider {
@@ -825,148 +570,13 @@
     width: 400px;
 }
 
-@media (max-width: 894px) {
-    .home-truck-locations {
-        padding-top: 80px;
-    }
-
-    .truck-stop-text.london,
-    .truck-stop-text.rome {
-        min-height: 420px;
-    }
-
-    .truck-stop-text.berlin {
-        min-height: 600px;
-    }
-
-    .truck-stop-text.london {
-        padding: 0 5%;
-    }
-
-    .truck-stop-text.london h2,
-    .truck-stop-text.london .truck-stop-infos {
-        width: 52%;
-    }
-
-    .truck-stop-text.berlin {
-        padding-right: 4%;
-    }
-
-    .truck-stop-text.berlin h2,
-    .truck-stop-text.berlin .truck-stop-infos {
-        width: 43%;
-    }
-
-    .truck-stop-text.rome {
-        padding-top: 70px;
-    }
-
-    .locations-group>img {
-        left: 3%;
-        width: 300px;
-    }
-}
-
-@media (max-width: 720px) {
-    .home-truck-locations {
-        padding: 64px 0 50px;
-    }
-
-    .truck-locate-title {
-        width: calc(100% - 40px);
-        margin-bottom: 36px;
-    }
-
-    .truck-locate-title h1 {
-        font-size: var(--menu-title-size);
-    }
-
-    .locations-group {
-        gap: 48px;
-        padding-bottom: 180px;
-    }
-
-    .truck-stop-text.london,
-    .truck-stop-text.rome {
-        width: calc(100% - 32px);
-    }
-
-    .truck-stop-text.london {
-        min-height: 430px;
-    }
-
-    .truck-stop-text.berlin {
-        width: calc(100% - 32px);
-        min-height: 480px;
-    }
-
-    .truck-stop-text.rome {
-        min-height: 420px;
-    }
-
-    .truck-stop-text h2 {
-        margin-bottom: 18px;
-        font-size: var(--menu-title-size);
-        line-height: 1.1;
-    }
-
-    .truck-stop-infos {
-        gap: 8px;
-    }
-
-    .info-locate,
-    .info-time,
-    .info-contact {
-        gap: 8px;
-    }
-
-    .truck-stop-infos img {
-        flex-basis: 20px;
-        width: 20px;
-        height: 20px;
-    }
-
-    .truck-stop-infos p {
-        font-size: 13px;
-        line-height: 1.4;
-    }
-
-    .truck-stop-text.london h2,
-    .truck-stop-text.london .truck-stop-infos {
-        width: 68%;
-    }
-
-    .truck-stop-text.berlin h2,
-    .truck-stop-text.berlin .truck-stop-infos {
-        width: 45%;
-    }
-
-    .truck-stop-text.rome {
-        padding-top: 48px;
-    }
-
-    .truck-stop-text.rome h2 {
-        margin-bottom: 10px;
-        font-size: var(--element-title-size);
-        line-height: var(--element-title-line-height);
-    }
-
-    .rome-divider {
-        margin-bottom: 14px;
-    }
-
-    .locations-group>img {
-        left: 3%;
-        width: 190px;
-    }
-}
 
 
 .follow-socials {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 0 72px;
+    padding: 0 67px;
     padding-top: 189px;
     padding-bottom: 132px;
     background-color: var(--beigewhite);
@@ -974,10 +584,6 @@
 
 .follow-socials h3 {
     margin-bottom: 6px;
-    color: var(--dark);
-    font-family: var(--lilita);
-    font-size: 14px;
-    font-weight: 100;
 }
 
 .follow-socials>span {
@@ -990,42 +596,187 @@
 
 .follow-socials-imgs {
     display: flex;
+    flex-wrap: wrap;
     flex-direction: row;
     justify-content: center;
     gap: 30px;
-
 }
 
 .follow-socials-imgs img {
-    flex: 1;
+    flex: 0 1 209px;
     min-width: 0;
     aspect-ratio: 1;
     object-fit: cover;
-    width: 209px;
 }
 
-@media (max-width: 720px) {
-    .follow-socials {
-        padding: 72px 20px 48px;
-    }
-
-    .follow-socials-imgs {
-        justify-content: flex-start;
-        gap: 12px;
-        overflow-x: auto;
-    }
-
-    .follow-socials-imgs img {
-        flex: 0 0 42vw;
-    }
-}
 
 .sub-footer {
     padding: 55px 0;
-    color: var(--white);
     background-color: var(--red);
-    font-family: var(--lilita);
-    font-size: var(--footer-subtitle-size);
-    line-height: var(--footer-subtitle-line-height);
     text-align: center;
+}
+
+.sub-footer h2 {
+    color: var(--beigewhite);
+}
+
+@media (max-width: 1278px) {
+    .mainpage {
+        height: 739px;
+        padding: 60px 0;
+    }
+
+    .hero-text {
+        padding: 130px 0;
+        gap: 57px;
+    }
+
+    .hero-text h1 {
+        max-width: 775px;
+    }
+
+    .home-burger,
+    .home-fries {
+        width: 211px;
+    }
+
+    .home-burger {
+        top: 105px;
+        right: 16%;
+    }
+
+    .home-fries {
+        top: 260px;
+        left: 10.5%;
+    }
+
+    .street-cuisine {
+        padding-top: 230px;
+    }
+
+    .street-cuisine-title h1 {
+        max-width: 417px;
+    }
+
+    .street-cuisine-food {
+        max-width: 1184px;
+    }
+
+    .street-cuisine-food>div {
+        padding: 72px 32px;
+    }
+
+    .experience-food {
+        gap: 25px;
+    }
+
+    .experience-img {
+        max-width: 616px;
+    }
+
+    .experience-text p {
+        max-width: 542px;
+    }
+
+    .experience-decor {
+        max-width: 250px;
+        bottom: -100px;
+    }
+
+
+    .explore-us {
+        gap: 42px;
+        padding: 80px;
+    }
+
+    .explore-us-text {
+        display: block;
+    }
+
+    .explore-us-title {
+        max-width: 950px;
+    }
+
+    .explore-us-title h1 {
+        display: inline;
+        max-width: none;
+    }
+
+    .explore-us-text>p {
+        position: static;
+        max-width: 544px;
+        margin: 0 0 0 auto;
+    }
+
+    .explore-us-menu {
+        gap: 32px;
+    }
+
+    .explore-us-main-dishes>h2,
+    .explore-us-sides>h2 {
+        margin-bottom: 20px;
+        padding-bottom: 17px;
+    }
+
+    .serving-fresh-grp {
+        padding: 40px 37px;
+    }
+
+    .serving-fresh-grp h1 {
+        max-width: 225px;
+    }
+
+    .serving-fresh-grp P {
+        max-width: 221px;
+    }
+
+    .serving-fresh-grp .our-menu {
+        margin-top: 91px;
+    }
+
+    .home-reviews {
+        padding: 51px 59px;
+    }
+
+    .hr-reviews-name-stars {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+
+    .home-reviews-content>h1 {
+        margin-top: 50px;
+    }
+
+    .truck-stop-text.berlin {
+        min-height: 0;
+        aspect-ratio: 2 / 1;
+        margin: 0 auto;
+    }
+
+
+    .locations-group>img {
+        left: 6%;
+        bottom: -40px;
+        width: 313px;
+    }
+
+    .home-truck-locations {
+        padding-top: 100px;
+        padding-bottom: 100px;
+    }
+
+    .follow-socials {
+        padding: 0 37px;
+        padding-top: 101px;
+        padding-bottom: 75px;
+    }
+
+    .follow-socials-imgs {
+        gap: 26px;
+    }
+
+    .follow-socials-imgs img {
+        width: 179px;
+    }
 }
