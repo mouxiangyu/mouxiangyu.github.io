@@ -433,3 +433,166 @@
         padding: 30px;
     }
 }
+
+@media (max-width: 766px) {
+
+    /* === OUR STORY ===
+       Image on top, text underneath. */
+    .our-story {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .our-story-image {
+        flex: none;
+        width: 100%;
+    }
+
+    .our-story-content {
+        flex: none;
+        gap: 30px;
+    }
+
+    .our-story-intro br {
+        display: none;
+    }
+
+    /* === TRUSTED BY ===
+       Logos wrap, two per row, the last one centered. */
+    .trusted-by {
+        padding: 30px 30px 50px;
+    }
+
+    .trusted-logos {
+        flex-wrap: wrap;
+        justify-content: space-around;
+        gap: 30px 0;
+    }
+
+    .trusted-logos img {
+        flex: none;
+        width: 40%;
+        height: 56px;
+        object-fit: contain;
+    }
+
+    .section-divider {
+        margin: 0 30px;
+    }
+
+    /* === OUR LEADERS ===
+       Intro on top, the two cards side by side underneath. */
+    .our-leaders {
+        flex-direction: column;
+        gap: 30px;
+        padding: 50px 30px 70px;
+    }
+
+    .leaders-intro {
+        flex: none;
+    }
+
+    .leaders-list {
+        flex: none;
+        width: 100%;
+        gap: 12px;
+    }
+
+    /* === ANIMATION BANNER === */
+    .banner-animation {
+        height: 240px;
+        margin: 100px 0;
+    }
+
+    .banner-red {
+        top: 30px;
+    }
+
+    .banner-yellow {
+        top: 85px;
+    }
+
+    .banner-track .hero-title {
+        padding-right: 24px;
+        font-size: 44px;
+    }
+
+    /* === PHOTO BREAK === */
+    .photo-break img {
+        height: 170px;
+    }
+
+    /* === BY THE NUMBERS ===
+       Intro on its own row, stats two per row. */
+    .by-numbers {
+        padding: 50px 30px;
+    }
+
+    .numbers-grid {
+        row-gap: 40px;
+    }
+
+    .numbers-intro {
+        width: 100%;
+    }
+
+    .numbers-intro p {
+        max-width: none;
+    }
+
+    .stat {
+        width: 50%;
+    }
+
+    /* === REVIEWS ===
+       Image on top, card underneath. */
+    .reviews {
+        flex-direction: column;
+        gap: 12px;
+        padding: 40px 22px;
+    }
+
+    .review-image {
+        flex: none;
+        width: 100%;
+    }
+
+    .review-image img {
+        width: 100%;
+    }
+
+    .review-card {
+        flex: none;
+        padding: 24px;
+    }
+
+    .review-text {
+        margin-bottom: 40px;
+    }
+
+    /* === FAQ === */
+    .faq {
+        padding: 50px 25px 80px;
+    }
+
+    .faq-list {
+        margin-top: 30px;
+        gap: 16px;
+    }
+
+    .faq-item {
+        padding: 24px;
+    }
+
+    .faq-question {
+        gap: 12px;
+    }
+
+    .faq-question img {
+        flex: none;
+    }
+
+    .faq-item p {
+        max-width: 100%;
+    }
+}
