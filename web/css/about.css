@@ -151,3 +151,39 @@
     line-height: 1.3;
     white-space: nowrap;
 }
+
+/* === PHOTO BREAK === */
+.photo-break img {
+    width: 100%;
+    height: 654px;
+    object-fit: cover;
+}
+
+/* === BY THE NUMBERS ===
+   4-column grid: the intro takes the first two columns, then the six
+   stats fill the rest (.numbers-grid is "display: contents"). */
+.by-numbers {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 100px 30px;
+    padding: 120px 80px;
+}
+
+.numbers-intro {
+    grid-column: 1 / 3;
+    max-width: 400px;
+}
+
+.numbers-intro .menu-title {
+    margin-bottom: 14px;
+}
+
+.numbers-grid {
+    display: contents;
+}
+
+.stat .element-title {
+    font-size: 100px;
+    line-height: 1;
+    margin-bottom: 12px;
+}
