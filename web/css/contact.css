@@ -1,0 +1,193 @@
+.infobar a {
+    color: var(--dark);
+}
+
+.contact-number p {
+    color: var(--dark);
+}
+
+/* === GET IN TOUCH === */
+.get-in-touch {
+    display: flex;
+    gap: 100px;
+    padding: 200px 100px 120px;
+}
+
+/* ---------- left: intro + contact info ---------- */
+.contact-intro {
+    flex: 1;
+    min-width: 0;
+}
+
+.contact-intro .section-title {
+    margin: 12px 0 20px;
+}
+
+.contact-intro>p {
+    max-width: 480px;
+}
+
+.contact-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 50px;
+}
+
+.contact-info-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.contact-info-icon {
+    flex: none;
+    width: 26px;
+}
+
+.contact-info-icon img {
+    display: block;
+    width: 100%;
+}
+
+/* phone number is bold and dark */
+.contact-info-phone {
+    font-family: var(--lilita);
+    font-weight: var(--font-weight);
+    color: var(--dark);
+}
+
+/* ---------- right: form ---------- */
+.contact-form {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    padding-top: 28px;
+}
+
+/* name + email side by side */
+.form-row {
+    display: flex;
+    gap: 22px;
+}
+
+.form-row .form-field {
+    flex: 1;
+    min-width: 0;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-label {
+    font-family: var(--lilita);
+    font-weight: var(--font-weight);
+    font-size: var(--btnfont);
+    line-height: 1;
+    color: var(--dark);
+}
+
+.required {
+    color: var(--red);
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form textarea {
+    width: 100%;
+    padding: 13px 14px;
+    font-family: var(--rubik);
+    font-size: var(--paragraph-size);
+    color: var(--dark);
+    background-color: var(--beigewhite);
+    border-style: solid;
+    border-width: 1px;
+    border-color: var(--outline);
+    border-radius: 0;
+    outline: none;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"] {
+    height: 53px;
+}
+
+.contact-form textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: var(--gray);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--yellow);
+}
+
+/* consent checkbox row */
+.form-consent {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--gray);
+}
+
+.form-consent input {
+    flex: none;
+    width: 20px;
+    height: 20px;
+}
+
+.highlight-text {
+    color: var(--yellow);
+}
+
+/* send button keeps the width of its text */
+.contact-form .btn-main {
+    align-self: flex-start;
+}
+
+/* === INSTAGRAM === */
+.instagram {
+    padding: 60px 60px 160px;
+}
+
+.instagram-title {
+    text-align: center;
+}
+
+/* yellow line under the word INSTAGRAM (works for <span> or <p>) */
+.instagram-underline {
+    display: inline;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--yellow);
+}
+
+.instagram-gallery {
+    display: flex;
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.instagram-gallery a {
+    flex: 1;
+    min-width: 0;
+}
+
+.instagram-gallery img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}

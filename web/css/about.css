@@ -5,3 +5,431 @@
 .contact-number p {
     color: var(--dark);
 }
+
+.our-story img,
+.trusted-logos img,
+.leader-card img,
+.photo-break img,
+.review-image img {
+    display: block;
+}
+
+/* === OUR STORY === */
+.our-story {
+    display: flex;
+    gap: 130px;
+    padding: 227px 80px 100px;
+}
+
+.our-story-image {
+    flex: 1;
+}
+
+.our-story-image img {
+    height: 660px;
+}
+
+.our-story-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.our-story-intro .section-title {
+    margin: 20px 0;
+}
+
+.our-story-intro p {
+    margin-bottom: 30px;
+}
+
+.our-story-vision .menu-item {
+    margin-bottom: 12px;
+}
+
+/* === TRUSTED BY === */
+.trusted-by {
+    display: flex;
+    padding: 60px 120px 100px;
+}
+
+.trusted-by .menu-item {
+    width: 280px;
+}
+
+.trusted-logos {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+}
+
+.trusted-logos img {
+    height: 56px;
+}
+
+.section-divider {
+    border: none;
+    border-top: 1px solid var(--outline);
+    margin: 0 80px;
+}
+
+/* === OUR LEADERS === */
+.our-leaders {
+    display: flex;
+    gap: 60px;
+    padding: 80px 80px 140px;
+}
+
+.leaders-intro {
+    flex: 1;
+}
+
+.leaders-intro .section-title {
+    margin: 12px 0 24px;
+}
+
+.leaders-list {
+    flex: 1;
+    display: flex;
+    gap: 27px;
+}
+
+.leader-card {
+    flex: 1;
+}
+
+.leader-card img {
+    object-fit: cover;
+}
+
+.leader-card .menu-item {
+    margin-top: 14px;
+}
+
+.banner-animation {
+    position: relative;
+    height: 520px;
+    margin-bottom: 100px;
+    margin-top: 100px;
+}
+
+.banner-band {
+    position: absolute;
+    left: -20px;
+    padding: 20px 0;
+}
+
+.banner-red {
+    top: 70px;
+    background-color: var(--red);
+    transform: rotate(3deg);
+}
+
+.banner-yellow {
+    top: 100px;
+    background-color: var(--yellow);
+    transform: rotate(-3deg);
+}
+
+.banner-track {
+    display: flex;
+}
+
+.banner-red .banner-track {
+    margin-left: -150px;
+}
+
+.banner-yellow .banner-track {
+    margin-left: -100px;
+}
+
+.banner-track .hero-title {
+    flex: none;
+    padding-right: 60px;
+    font-size: 120px;
+    line-height: 1.3;
+    white-space: nowrap;
+}
+
+/* === PHOTO BREAK === */
+.photo-break img {
+    width: 100%;
+    height: 654px;
+    object-fit: cover;
+}
+
+/* === BY THE NUMBERS ===
+   4-column grid: the intro takes the first two columns, then the six
+   stats fill the rest (.numbers-grid is "display: contents"). */
+.by-numbers {
+    padding: 120px 80px;
+}
+
+.numbers-grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    row-gap: 100px;
+}
+
+.numbers-intro {
+    width: 50%;
+}
+
+.numbers-intro p {
+    max-width: 400px;
+}
+
+.numbers-intro .menu-title {
+    margin-bottom: 14px;
+}
+
+.stat {
+    width: 25%;
+}
+
+.stat .element-title {
+    font-size: 100px;
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+/* === REVIEWS === */
+.reviews {
+    display: flex;
+    gap: 43px;
+    padding: 160px 80px;
+    background-color: var(--beige);
+}
+
+.review-image {
+    flex: 1;
+}
+
+.review-image img {
+    max-width: 660px;
+}
+
+.review-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 48px;
+    background-color: var(--beigewhite);
+}
+
+.review-text {
+    max-width: 760px;
+}
+
+.review-footer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.review-author p {
+    margin-top: 4px;
+    font-size: 14px;
+}
+
+.review-dots {
+    display: flex;
+    gap: 16px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--outline);
+}
+
+.dot.active {
+    background-color: var(--gray);
+}
+
+/* === FAQ === */
+.faq {
+    padding: 100px 80px 160px;
+}
+
+.faq-intro .section-title {
+    margin-top: 12px;
+}
+
+.faq-list {
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.faq-item {
+    padding: 40px;
+    background-color: var(--beige);
+}
+
+.faq-question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.faq-question img {
+    width: 22px;
+    height: auto;
+}
+
+.faq-item p {
+    max-width: 85%;
+    margin-top: 16px;
+}
+
+@media (max-width: 1278px) {
+
+    /* === OUR STORY === */
+    .our-story {
+        gap: 40px;
+        padding: 200px 60px 80px;
+    }
+
+    .our-story-image {
+        min-width: 0;
+    }
+
+    .our-story-image img {
+        width: 100%;
+        height: 525px;
+        object-fit: cover;
+    }
+
+    .our-story-content {
+        min-width: 0;
+    }
+
+    /* === TRUSTED BY ===
+       Title moves on top, logos in a row underneath. */
+    .trusted-by {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        padding: 40px 60px 80px;
+        text-align: center;
+    }
+
+
+    .trusted-logos {
+        flex: none;
+        width: 100%;
+    }
+
+    .trusted-logos img {
+        height: 50px;
+    }
+
+    .section-divider {
+        margin: 0 60px;
+    }
+
+    /* === OUR LEADERS === */
+    .our-leaders {
+        gap: 30px;
+        padding: 60px 60px 100px;
+    }
+
+    .leaders-intro {
+        flex: 1;
+    }
+
+    .leaders-list {
+        flex: 2;
+        gap: 16px;
+    }
+
+    .leader-card img {
+        width: 100%;
+        height: 370px;
+    }
+
+    /* === ANIMATION BANNER === */
+    .banner-animation {
+        height: 380px;
+        margin: 60px 0;
+    }
+
+    .banner-red {
+        top: 50px;
+    }
+
+    .banner-yellow {
+        top: 110px;
+    }
+
+    .banner-track .hero-title {
+        padding-right: 40px;
+        font-size: 80px;
+    }
+
+    /* === PHOTO BREAK === */
+    .photo-break img {
+        height: 450px;
+    }
+
+    /* === BY THE NUMBERS === */
+    .by-numbers {
+        padding: 80px 60px;
+    }
+
+    .numbers-grid {
+        row-gap: 60px;
+    }
+
+    .numbers-intro p {
+        max-width: 330px;
+    }
+
+    .stat .element-title {
+        font-size: 70px;
+    }
+
+    /* === REVIEWS === */
+    .reviews {
+        gap: 30px;
+        padding: 70px 60px;
+    }
+
+    .review-image {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .review-image img {
+        width: 100%;
+    }
+
+    .review-card {
+        flex: 1.3;
+        padding: 30px;
+    }
+
+    /* === FAQ === */
+    .faq {
+        padding: 70px 60px 100px;
+    }
+
+    .faq-intro br {
+        display: none;
+    }
+
+    .faq-list {
+        margin-top: 50px;
+    }
+
+    .faq-item {
+        padding: 30px;
+    }
+}
