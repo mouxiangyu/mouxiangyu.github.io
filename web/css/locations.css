@@ -268,4 +268,143 @@
         width: 45%;
         padding: 30px 25px;
     }
+
+    .form-consent p {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 766px) {
+
+    /* === PAGE INTRO === */
+    .locations-intro {
+        padding: 110px 30px 30px;
+    }
+
+    .location-tabs .btn-location {
+        padding: 16px 18px;
+        font-size: 14px;
+    }
+
+    /* === SHARED === */
+    .location-list {
+        gap: 30px;
+    }
+
+    .location-item {
+        gap: 16px;
+    }
+
+    /* === 01. LONDON ===
+       The yellow title sits on top of the card edge, outside the box. */
+    .location-london {
+        padding: 90px 30px 60px;
+    }
+
+    .location-card {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 0 30px 40px;
+    }
+
+    .location-card .location-title {
+        margin: -50px 0 30px -30px;
+    }
+
+    .location-photo {
+        margin-top: 40px;
+    }
+
+    /* === 02. BERLIN ===
+       Everything centered, darker overlay over the whole photo. */
+    .location-berlin {
+        min-height: 520px;
+        padding: 60px 30px;
+        background:
+            linear-gradient(rgb(37 12 5 / 50%), rgb(37 12 5 / 85%)),
+            url('../images/bg berlin.jpg');
+        background-position: center;
+        background-size: cover;
+    }
+
+    .berlin-content .location-decor-title {
+        align-self: center;
+        font-size: min(var(--location-decor-size), 13vw);
+    }
+
+    .berlin-content .location-line {
+        margin: 16px 0 30px;
+    }
+
+    .berlin-content .location-list {
+        align-self: center;
+    }
+
+    .location-berlin .location-icon,
+    .location-roma .location-icon {
+        flex: 0 0 40px;
+        display: flex;
+        justify-content: center;
+    }
+
+
+    .location-berlin .location-heading,
+    .location-roma .location-heading {
+        flex: 1;
+        text-align: center;
+    }
+
+    /* === 03. ROMA ===
+       Photo moves to the top, then title, line and info. */
+    .location-roma {
+        padding: 60px 80px;
+    }
+
+    .roma-panel {
+        flex-direction: column-reverse;
+        gap: 30px;
+        min-height: 0;
+        padding: 40px 30px 50px;
+        border-radius: 100px;
+    }
+
+    .roma-photo {
+        flex: none;
+        align-self: center;
+        width: 60%;
+        height: 190px;
+    }
+
+    .roma-content {
+        flex: none;
+        width: 100%;
+    }
+
+    .roma-content .location-title {
+        text-align: center;
+        font-size: var(--location-decor-size);
+        line-height: var(--location-decor-line-height);
+    }
+
+    .roma-content .location-list {
+        width: 340px;
+        margin: 0 auto;
+    }
+
+    .roma-content .location-line {
+        margin: 16px 0 30px;
+    }
+
+    /* === CONTACT FORM === */
+    .contact-form-section {
+        justify-content: center;
+        min-height: 0;
+        padding: 60px 40px;
+    }
+
+    .contact-form-card {
+        width: 100%;
+        padding: 30px 25px;
+    }
 }
