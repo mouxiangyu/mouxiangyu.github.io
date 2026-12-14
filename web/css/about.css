@@ -5,3 +5,71 @@
 .contact-number p {
     color: var(--dark);
 }
+
+.our-story img,
+.trusted-logos img,
+.leader-card img,
+.photo-break img,
+.review-image img {
+    display: block;
+}
+
+/* === OUR STORY === */
+.our-story {
+    display: flex;
+    gap: 130px;
+    padding: 227px 80px 100px;
+}
+
+.our-story-image {
+    flex: 1;
+}
+
+.our-story-image img {
+    width: 100%;
+}
+
+.our-story-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.our-story-intro .section-title {
+    margin: 20px 0;
+}
+
+.our-story-intro p {
+    margin-bottom: 30px;
+}
+
+.our-story-vision .menu-item {
+    margin-bottom: 12px;
+}
+
+/* === TRUSTED BY === */
+.trusted-by {
+    display: flex;
+    padding: 60px 120px 100px;
+}
+
+.trusted-by .menu-item {
+    width: 280px;
+}
+
+.trusted-logos {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+}
+
+.trusted-logos img {
+    height: 56px;
+}
+
+.section-divider {
+    border: none;
+    border-top: 1px solid var(--outline);
+    margin: 0 80px;
+}
