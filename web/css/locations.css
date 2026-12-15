@@ -274,11 +274,18 @@
     }
 }
 
+@media (max-width: 1064px) {
+    .form-consent p {
+        font-size: 10px;
+    }
+}
+
+
 @media (max-width: 766px) {
 
     /* === PAGE INTRO === */
     .locations-intro {
-        padding: 110px 30px 30px;
+        padding: 150px 30px 30px;
     }
 
     .location-tabs .btn-location {
