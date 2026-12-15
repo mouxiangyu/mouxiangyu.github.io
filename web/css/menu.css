@@ -447,7 +447,7 @@
 
     /* === PAGE TITLE === */
     .section-title.page-title {
-        padding: 40px 20px;
+        padding: 90px 20px 0px;
     }
 
     /* === MAIN DISHES ===*/
@@ -457,10 +457,6 @@
         padding: 0 20px 60px;
     }
 
-    .main-dishes-images {
-        flex: none;
-        width: 100%;
-    }
 
     .main-dishes-images img {
         height: auto;
