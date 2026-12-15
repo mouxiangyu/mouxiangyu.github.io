@@ -780,3 +780,95 @@
         width: 179px;
     }
 }
+
+@media (max-width: 766px) {
+
+    .hero-text {
+        padding: 130px 0;
+        gap: 30px;
+    }
+
+    .hero-text h1 {
+        max-width: 579px;
+    }
+
+    .home-burger,
+    .home-fries {
+        width: 177px;
+    }
+
+    .home-burger {
+        top: 150px;
+        right: 13%;
+    }
+
+    .home-fries {
+        top: 245px;
+        left: 5%;
+    }
+
+    .street-cuisine {
+        padding-top: 100px;
+    }
+
+    .street-cuisine-title h3 {
+        margin-bottom: 0px;
+    }
+
+    .street-cuisine-food {
+        flex-direction: column;
+    }
+
+    .street-cuisine-food>div {
+        min-height: 182px;
+        padding: 43px 32px;
+    }
+
+    .experience-food {
+        flex-direction: column;
+    }
+
+    .experience-img {
+        max-width: 768px;
+        width: 100%;
+    }
+
+    .experience-img img {
+        height: 308px;
+    }
+
+    .experience-text h3 {
+        margin-bottom: 0px;
+    }
+
+    .experience-text h1 {
+        margin-bottom: 10px;
+    }
+
+    .experience-text p {
+        max-width: 693px;
+        margin-bottom: 24px;
+    }
+
+    .experience-decor {
+        max-width: 150px;
+        bottom: -60px;
+    }
+
+    .explore-us {
+        padding: 70px 28px;
+    }
+
+    .explore-us-text>p {
+        margin: 0;
+        max-width: 702px;
+    }
+
+    .explore-us-menu {
+        flex-direction: column;
+    }
+
+    .explore-menu-foods {
+        flex-direction: column;
+    }
+}

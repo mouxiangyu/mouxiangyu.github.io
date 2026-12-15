@@ -482,6 +482,10 @@ header {
     .contactgrp {
         display: none;
     }
+
+    header {
+        justify-content: space-between;
+    }
 }
 
 /*footer css*/
