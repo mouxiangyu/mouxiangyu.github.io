@@ -1,0 +1,112 @@
+.infobar a,
+.contact-number p {
+    color: var(--dark);
+}
+
+.our-story {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    padding: 220px 81px;
+}
+
+.our-story-images {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 28px;
+}
+
+.our-story-images img {
+    width: 100%;
+}
+
+.our-story-chef {
+    max-width: 482px;
+}
+
+.our-story-truck {
+    max-width: 862px;
+}
+
+.our-story-text {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.our-story-intro {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.our-story-intro p {
+    max-width: 416px;
+}
+
+
+.our-story-title .section-title {
+    margin-top: 12px;
+}
+
+.our-story-about,
+.our-story-founded {
+    max-width: 416px;
+    border-top: 2px solid var(--dark);
+    padding-top: 24px;
+}
+
+.street-cuisine-food {
+    display: flex;
+    flex-direction: row;
+    max-width: 1379px;
+    margin: 0 auto;
+}
+
+.stc {
+    display: flex;
+    flex-direction: column;
+    gap: 47px;
+}
+
+.street-cuisine-food>div {
+    flex: 1;
+    padding: 75px 48px;
+    border: 1px solid var(--outline);
+    text-align: left;
+}
+
+.stc-food-icon {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.menu-item {
+    padding-bottom: 12px;
+}
+
+.latest-news {
+    display: flex;
+    flex-direction: column;
+}
+
+.latest-news-title {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+
+.latest-news-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.news-small-business,
+.news-hidden-gem {
+    display: flex;
+    flex-direction: row;
+}
