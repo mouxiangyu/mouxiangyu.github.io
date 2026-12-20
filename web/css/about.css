@@ -214,10 +214,15 @@
 
 .review-image {
     flex: 1;
+    min-width: 0;
+    display: flex;
 }
 
 .review-image img {
+    flex: 1;
+    min-width: 0;
     max-width: 660px;
+    object-fit: cover;
 }
 
 .review-card {
@@ -411,7 +416,7 @@
     }
 
     .review-image img {
-        width: 100%;
+        aspect-ratio: 7 / 5;
     }
 
     .review-card {
@@ -561,7 +566,8 @@
     }
 
     .review-image img {
-        width: 100%;
+        max-width: none;
+        aspect-ratio: 5 / 2;
     }
 
     .review-card {
