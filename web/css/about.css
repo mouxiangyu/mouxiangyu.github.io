@@ -23,10 +23,14 @@
 
 .our-story-image {
     flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
 }
 
 .our-story-image img {
-    height: 660px;
+    aspect-ratio: 6 / 7;
+    object-fit: cover;
 }
 
 .our-story-content {
@@ -83,6 +87,7 @@
 
 .leaders-intro {
     flex: 1;
+    min-width: 0;
 }
 
 .leaders-intro .section-title {
@@ -90,16 +95,21 @@
 }
 
 .leaders-list {
-    flex: 1;
+    flex: 2;
+    min-width: 0;
     display: flex;
     gap: 27px;
 }
 
 .leader-card {
-    flex: 1;
+    flex: none;
+    width: calc(100% / 2 - calc(27px / 2));
+    display: flex;
+    flex-direction: column;
 }
 
 .leader-card img {
+    aspect-ratio: 3 / 4;
     object-fit: cover;
 }
 
@@ -300,11 +310,6 @@
         min-width: 0;
     }
 
-    .our-story-image img {
-        width: 100%;
-        height: 525px;
-        object-fit: cover;
-    }
 
     .our-story-content {
         min-width: 0;
@@ -349,9 +354,8 @@
         gap: 16px;
     }
 
-    .leader-card img {
-        width: 100%;
-        height: 370px;
+    .leader-card {
+        width: calc(100% / 2 - calc(20px / 2));
     }
 
     /* === ANIMATION BANNER === */
