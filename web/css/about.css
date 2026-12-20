@@ -169,7 +169,6 @@
 .numbers-grid {
     display: flex;
     flex-wrap: wrap;
-    align-items: flex-start;
     row-gap: 100px;
 }
 
