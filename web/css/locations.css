@@ -89,7 +89,7 @@
 .berlin-content {
     display: flex;
     flex-direction: column;
-    width: 100%;
+    flex: 1;
 }
 
 /* title and info sit on the right, the line runs the full width */
@@ -238,9 +238,6 @@
         padding: 0 50px;
     }
 
-    .berlin-content .location-list {
-        width: 45%;
-    }
 
     /* === 03. ROMA === */
     .location-roma {
@@ -365,7 +362,7 @@
     /* === 03. ROMA ===
        Photo moves to the top, then title, line and info. */
     .location-roma {
-        padding: 60px 80px;
+        padding: 60px 30px;
     }
 
     .roma-panel {
@@ -388,14 +385,15 @@
         width: 100%;
     }
 
+
     .roma-content .location-title {
         text-align: center;
-        font-size: var(--location-decor-size);
+        font-size: min(var(--location-decor-size), 13vw);
         line-height: var(--location-decor-line-height);
     }
 
     .roma-content .location-list {
-        width: 340px;
+        max-width: 340px;
         margin: 0 auto;
     }
 
