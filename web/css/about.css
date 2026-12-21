@@ -163,9 +163,15 @@
 }
 
 /* === PHOTO BREAK === */
+
+.photo-break {
+    display: flex;
+}
+
 .photo-break img {
-    width: 100%;
-    height: 654px;
+    flex: 1;
+    min-width: 0;
+    aspect-ratio: 7 / 3;
     object-fit: cover;
 }
 
@@ -382,11 +388,6 @@
         font-size: 80px;
     }
 
-    /* === PHOTO BREAK === */
-    .photo-break img {
-        height: 450px;
-    }
-
     /* === BY THE NUMBERS === */
     .by-numbers {
         padding: 80px 60px;
@@ -479,7 +480,7 @@
 
     .trusted-logos img {
         flex: none;
-        width: 40%;
+        width: calc(100% / 2 - calc(30px / 2));
         height: 56px;
         object-fit: contain;
     }
@@ -496,13 +497,7 @@
         padding: 50px 30px 70px;
     }
 
-    .leaders-intro {
-        flex: none;
-    }
-
     .leaders-list {
-        flex: none;
-        width: 100%;
         gap: 12px;
     }
 
@@ -523,11 +518,6 @@
     .banner-track .hero-title {
         padding-right: 24px;
         font-size: 44px;
-    }
-
-    /* === PHOTO BREAK === */
-    .photo-break img {
-        height: 170px;
     }
 
     /* === BY THE NUMBERS ===
@@ -560,13 +550,7 @@
         padding: 40px 22px;
     }
 
-    .review-image {
-        flex: none;
-        width: 100%;
-    }
-
     .review-image img {
-        max-width: none;
         aspect-ratio: 5 / 2;
     }
 

@@ -329,24 +329,27 @@
 
     /* === PAGE TITLE === */
     .section-title.page-title {
-        padding: 80px 40px;
+        padding: 150px 0px 0px;
     }
 
     /* === MAIN DISHES === */
     .main-dishes {
         gap: 30px;
         padding: 0 40px 80px;
+        align-items: center;
     }
 
-    /* fix: images were wider than their column and overlapped the list */
     .main-dishes-images {
         min-width: 0;
+        align-items: flex-start;
     }
+
 
     .main-dishes-images img {
         flex: 1;
         min-width: 0;
-        width: 100%;
+        height: auto;
+        aspect-ratio: 3 / 5;
         object-fit: cover;
     }
 
@@ -452,16 +455,13 @@
     /* === MAIN DISHES ===*/
     .main-dishes {
         flex-direction: column;
+        align-items: stretch;
         gap: 40px;
         padding: 0 20px 60px;
     }
 
-
-    .main-dishes-images img {
-        height: auto;
-        aspect-ratio: 3 / 5;
-        object-fit: cover;
-        object-position: center;
+    .main-dishes-images {
+        flex: none;
     }
 
     .main-dishes-list {
