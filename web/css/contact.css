@@ -59,6 +59,7 @@
     flex-direction: column;
     gap: 28px;
     padding-top: 28px;
+
 }
 
 /* name + email side by side */
@@ -102,6 +103,7 @@
     border-style: solid;
     border-width: 1px;
     border-color: var(--outline);
+    outline: none;
 }
 
 .contact-form input[type="text"],
@@ -124,7 +126,7 @@
     display: flex;
     align-items: center;
     gap: 10px;
-    font-size: 14px;
+    font-size: var(--paragraph-size);
     color: var(--gray);
 }
 
