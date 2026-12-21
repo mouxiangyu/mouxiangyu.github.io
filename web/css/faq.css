@@ -102,7 +102,7 @@
     /* === REVIEWS === */
     .reviews {
         gap: 30px;
-        padding: 70px 60px;
+        padding: 150px 70px 60px;
     }
 
     .review-image {
@@ -139,12 +139,11 @@
 
 @media (max-width: 766px) {
 
-    /* === REVIEWS ===
-       Image on top, card underneath. */
+    /* === REVIEWS === */
     .reviews {
         flex-direction: column;
         gap: 12px;
-        padding: 40px 22px;
+        padding: 150px 40px 22px;
     }
 
     .review-image img {

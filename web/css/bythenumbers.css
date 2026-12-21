@@ -13,6 +13,7 @@
 
 .by-numbers {
     padding: 120px 80px;
+    margin-bottom: 50px;
 }
 
 .numbers-grid {
@@ -44,6 +45,10 @@
 }
 
 @media (max-width: 1278px) {
+    .photo-break img {
+        margin-top: 150px;
+    }
+
     .by-numbers {
         padding: 80px 60px;
     }
