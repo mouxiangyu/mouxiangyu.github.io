@@ -16,17 +16,22 @@
     flex-direction: row;
     align-items: flex-start;
     gap: 28px;
+    width: 100%;
+    max-width: 1372px;
 }
 
 .our-story-images img {
     width: 100%;
+    height: auto;
 }
 
 .our-story-chef {
+    min-width: 0;
     max-width: 482px;
 }
 
 .our-story-truck {
+    min-width: 0;
     max-width: 862px;
 }
 
@@ -336,4 +341,92 @@
 
 .running-banner-group img {
     display: block;
+}
+
+@media (max-width: 1278px) {
+
+    .our-story-chef {
+        max-width: 330px;
+    }
+
+    .our-story-truck {
+        max-width: 750px;
+    }
+
+    .our-story-intro p {
+        max-width: 367px;
+    }
+
+    .street-cuisine-food {
+        flex-wrap: wrap;
+        padding: 0 37px;
+    }
+
+    .street-cuisine-food>div {
+        flex: 0 0 50%;
+    }
+
+    .stc {
+        gap: 0;
+    }
+
+    .menu-item {
+        padding-bottom: 0;
+    }
+
+    .latest-news {
+        padding: 150px 37px;
+    }
+
+    .gallery-menu {
+        padding: 0 37px;
+    }
+
+    .gallery-menu>div>img {
+        height: 350px;
+        object-fit: cover;
+    }
+
+    .gallery-menu-text {
+        padding-top: 12px;
+    }
+
+    .by-numbers {
+        padding: 80px 60px;
+    }
+
+    .numbers-grid {
+        row-gap: 60px;
+    }
+
+    .numbers-intro p {
+        max-width: 330px;
+    }
+
+    .stat .element-title {
+        font-size: 70px;
+    }
+
+    .guest-stories {
+        padding: 0 37px;
+    }
+
+
+    .reviews {
+        padding: 0;
+    }
+
+    .review-image {
+        min-width: 0;
+    }
+
+    .review-image img {
+        width: 481px;
+    }
+
+    .review-card {
+        padding: 30px;
+    }
+
+
 }
