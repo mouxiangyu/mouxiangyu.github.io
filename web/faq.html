@@ -137,31 +137,9 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
     <script src="js/common.js"></script>
-
-    <script>
-
-        // REVIEWS: card
-        gsap.from("#review-card", {
-            ...wave,
-            scrollTrigger: {
-                trigger: "#reviews",
-                start: "top center",
-            }
-        });
-
-        // FAQ: questions
-        gsap.from("#faq-list .faq-item", {
-            ...wave,
-            scrollTrigger: {
-                trigger: "#faq-list",
-                start: "top center",
-            }
-        });
-
-
-    </script>
-
+    <script src="js/faq.js"></script>
     <script src="js/mobile-menu.js"></script>
+
 
 </body>
 
