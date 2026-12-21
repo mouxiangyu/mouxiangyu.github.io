@@ -32,8 +32,8 @@
 
     <main>
         <!-- OUR STORY -->
-        <section class="our-story">
-            <div class="our-story-image">
+        <section id="our-story" class="our-story">
+            <div id="our-story-image" class="our-story-image">
                 <img src="images/about chef.jpg" alt="Smiling chef in a white jacket with arms crossed">
             </div>
 
@@ -56,7 +56,7 @@
         </section>
 
         <!-- TRUSTED BY -->
-        <section class="trusted-by">
+        <section id="trusted-by" class="trusted-by">
             <h2 class="menu-item">TRUSTED BY TOP<br>COMPANIES</h2>
             <div class="trusted-logos">
                 <img src="images/heinz logo.png" alt="Heinz logo">
@@ -70,7 +70,7 @@
         <hr class="section-divider">
 
         <!-- OUR LEADERS -->
-        <section class="our-leaders">
+        <section id="our-leaders" class="our-leaders">
             <div class="leaders-intro">
                 <h3 class="section-subtitle">MEET OUR TEAM</h3>
                 <h2 class="section-title">OUR LEADERS</h2>
@@ -94,13 +94,13 @@
 
         <!-- ANIMATION BANNER -->
         <section class="banner-animation" aria-hidden="true">
-            <div class="banner-band banner-red">
+            <div id="banner-red" class="banner-band banner-red">
                 <div class="banner-track">
                     <span class="hero-title">CREATIVE EATS FOR MODERN STREET FOOD</span>
                     <span class="hero-title">CREATIVE EATS FOR MODERN STREET FOOD</span>
                 </div>
             </div>
-            <div class="banner-band banner-yellow">
+            <div id="banner-yellow" class="banner-band banner-yellow">
                 <div class="banner-track">
                     <span class="hero-title">CREATIVE EATS FOR MODERN STREET FOOD</span>
                     <span class="hero-title">CREATIVE EATS FOR MODERN STREET FOOD</span>
@@ -114,7 +114,7 @@
         </section>
 
         <!-- BY THE NUMBERS -->
-        <section class="by-numbers">
+        <section id="by-numbers" class="by-numbers">
 
             <div class="numbers-grid">
                 <div class="numbers-intro">
@@ -150,12 +150,12 @@
         </section>
 
         <!-- REVIEWS -->
-        <section class="reviews">
+        <section id="reviews" class="reviews">
             <div class="review-image">
                 <img src="images/review sophie.jpg" alt="Sophie holding a red drink in front of a red food truck">
             </div>
 
-            <div class="review-card">
+            <div id="review-card" class="review-card">
                 <h2 class="menu-item review-text">EVERY MEAL FROM FUZZY'S IS A JOY, AND THEIR TEAM IS ALWAYS WARM AND
                     FAST. GREAT FOR EVERY EVENT, BIG OR SMALL. I WOULD BOOK THEM AGAIN SOON!</h2>
 
@@ -180,7 +180,7 @@
                 <h2 class="section-title">FREQUENTLY ASKED QUESTIONS<br>ABOUT OUR SERVICES</h2>
             </div>
 
-            <div class="faq-list">
+            <div id="faq-list" class="faq-list">
                 <div class="faq-item faq-open">
                     <div class="faq-question">
                         <h3 class="menu-item">WHAT TYPES OF FOOD SERVICES ARE AVAILABLE?</h3>
@@ -244,6 +244,79 @@
             <h1 class="footer-title">FUZZY'S TRUCK</h1>
         </div>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
+    <script src="js/common.js"></script>
+
+    <script>
+
+        gsap.from("#our-story-image img", {
+            ...wave,
+            scrollTrigger: {
+                trigger: "#our-story",
+                start: "top center",
+            }
+        });
+
+        // TRUSTED BY: logos
+        gsap.from("#trusted-by .trusted-logos img", {
+            ...wave,
+            scrollTrigger: {
+                trigger: "#trusted-by",
+                start: "top center",
+            }
+        });
+
+        // OUR LEADERS: cards
+        gsap.from("#our-leaders .leader-card", {
+            ...wave,
+            scrollTrigger: {
+                trigger: "#our-leaders",
+                start: "top center",
+            }
+        });
+
+        // BY THE NUMBERS: stats
+        gsap.from("#by-numbers .stat", {
+            ...wave,
+            scrollTrigger: {
+                trigger: "#by-numbers",
+                start: "top center",
+            }
+        });
+
+        // REVIEWS: card
+        gsap.from("#review-card", {
+            ...wave,
+            scrollTrigger: {
+                trigger: "#reviews",
+                start: "top center",
+            }
+        });
+
+        // FAQ: questions
+        gsap.from("#faq-list .faq-item", {
+            ...wave,
+            scrollTrigger: {
+                trigger: "#faq-list",
+                start: "top center",
+            }
+        });
+
+        // RED BAND: moves left
+        gsap.fromTo("#banner-red .banner-track",
+            { xPercent: 0 }, // FROM
+            { xPercent: -50, duration: 20, ease: "none", repeat: -1 } // TO
+        );
+
+        // YELLOW BAND: moves right
+        gsap.fromTo("#banner-yellow .banner-track",
+            { xPercent: -50 }, // FROM
+            { xPercent: 0, duration: 20, ease: "none", repeat: -1 } // TO
+        );
+    </script>
 
 </body>
 
