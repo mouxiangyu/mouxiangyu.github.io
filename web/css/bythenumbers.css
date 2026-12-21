@@ -3,7 +3,6 @@
 }
 
 .photo-break img {
-    display: block;
     flex: 1;
     min-width: 0;
     aspect-ratio: 7 / 3;
