@@ -35,7 +35,7 @@
         <h1 class="section-title page-title">MENU</h1>
 
         <!-- MAIN DISHES -->
-        <section class="main-dishes">
+        <section id="main-dishes" class="main-dishes">
             <div class="main-dishes-images">
                 <img src="images/Menu fries.jpg" alt="Metal bucket of crispy fries with paper-wrapped sides">
                 <img src="images/Menu burger.jpg" alt="People holding a loaded burger with a skewer">
@@ -73,7 +73,7 @@
         </section>
 
         <!-- TRUCK FAVORITES -->
-        <section class="truck-favorites">
+        <section id="truck-favorites" class="truck-favorites">
             <h2 class="menu-title">TRUCK FAVORITES</h2>
             <hr class="menu-line">
             <hr class="menu-line">
@@ -164,7 +164,7 @@
         </section>
 
         <!-- WRAPS & TACOS -->
-        <section class="wraps-tacos">
+        <section id="wraps-tacos" class="wraps-tacos">
             <div class="wraps-tacos-content">
                 <h2 class="section-title vertical-title">WRAPS &amp; TACOS</h2>
 
@@ -199,7 +199,7 @@
         </section>
 
         <!-- DRINKS -->
-        <section class="drinks">
+        <section id="drinks" class="drinks">
             <div class="drinks-panel">
                 <div class="drinks-heading">
                     <hr class="drinks-line">
@@ -228,7 +228,7 @@
         </section>
 
         <!-- SNACKS & SIDES -->
-        <section class="snacks-sides">
+        <section id="snacks-sides" class="snacks-sides">
             <div class="snacks-card">
                 <h2 class="section-title">SNACKS &amp; SIDES</h2>
                 <p class="snacks-intro">Meet the crispy, cheesy, crave-worthy crew. Pick a favorite and make room for
@@ -305,18 +305,29 @@
     <script src="js/common.js"></script>
 
     <script>
-        gsap.from("#favorites-container", {
+        gsap.from("#favorites-container .dish-icon", {
             scrollTrigger: {
                 trigger: ".truck-favorites",
                 start: "top center",
             },
-            y: 10,
-            delay: 1,
+            y: 60,
             opacity: 0,
-            duration: 1.5,
-            ease: "power2.out"
+            duration: 1.2,
+            stagger: 0.15,
+            ease: "power3.out"
         });
 
+        gsap.from(".drink-card", {
+            scrollTrigger: {
+                trigger: ".drinks",
+                start: "top center",
+            },
+            y: 60,
+            opacity: 0,
+            duration: 1.2,
+            stagger: 0.15,
+            ease: "power3.out"
+        });
 
     </script>
 
