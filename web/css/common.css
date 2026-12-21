@@ -334,6 +334,7 @@ p {
 
 .btn-location:hover {
     background-color: var(--hover-yellow);
+    color: var(--beigewhite);
 }
 
 /*header css*/
