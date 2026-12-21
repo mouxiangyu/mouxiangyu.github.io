@@ -5,8 +5,8 @@ toggleButton.addEventListener("click", () => {
     infobar.classList.toggle("active");
     // Change icon
     if (infobar.classList.contains("active")) {
-        toggleButton.innerHTML = "&times;"; // × (cross)
+        toggleButton.innerHTML = '<img src="images/cross menu.png" alt="Close menu">';
     } else {
-        toggleButton.innerHTML = "&#9776;"; // ☰ (hamburger)
+        toggleButton.innerHTML = '<img src="images/hamburger menu.png" alt="Open menu">';
     }
 });

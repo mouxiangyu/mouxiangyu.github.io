@@ -421,6 +421,30 @@ header {
     z-index: 1001;
 }
 
+/*sub-menu*/
+.submenu {
+    opacity: 0;
+    position: absolute;
+    pointer-events: none;
+    transition: all 1s;
+    padding: 10px 15px;
+}
+
+.has-submenu:hover>.submenu {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.submenu a {
+    display: block;
+    padding: 5px;
+}
+
+.has-submenu>a::after {
+    content: " ⇂";
+    margin-left: 2px;
+}
+
 
 /*header media query*/
 
@@ -451,6 +475,7 @@ header {
     }
 
     .infobar {
+        display: flex;
         height: 100vh;
         width: 100%;
         opacity: 0;
@@ -458,7 +483,7 @@ header {
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        background-color: var(--color-dark);
+        background-color: var(--brown);
 
         position: fixed;
         top: 0;
@@ -470,7 +495,15 @@ header {
 
     .infobar.active {
         opacity: 1;
-        right: 0%;
+        right: 0;
+    }
+
+    .menu-item {
+        margin: 20px 0;
+    }
+
+    .menu-item a {
+        font-size: 28px;
     }
 }
 
