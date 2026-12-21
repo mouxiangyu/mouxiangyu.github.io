@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Fuzzy's</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/bythenumbers.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo"><img src="images/fuzzys logo red.png" a></div>
+        <div class="infobar active" id="mobile-menu">
+            <div class="menu-item"><a href="index.html">HOME</a></div>
+            <div class="menu-item"><a href="menu.html">MENU</a></div>
+            <div class="menu-item"><a href="gallery.html">GALLERY</a></div>
+            <div class="menu-item">
+                <div class="has-submenu"><a href="about.html">ABOUT</a>
+                    <div class="submenu"><a href="bythenumbers.html">BY THE NUMBERS</a><a href="faq.html">FAQ</a></div>
+                </div>
+            </div>
+            <div class="menu-item"><a href="locations.html">LOCATIONS</a></div>
+            <div class="menu-item"><a href="contact.html">CONTACT</a></div>
+        </div>
+        <div class="contactgrp">
+            <div class="contact-number"><img src="images/contact.png" alt="Contact our number +1840 841 25 69">
+                <p>+1840 841 25 69</p>
+            </div>
+            <div class="contact-btn"><a href="contact.html">CONTACT</a></div>
+        </div>
+        <div class="menu-toggle" id="menu-toggle"><img src="images/hamburger menu.png"></div>
+    </header>
+
+    <main>
+        <section class="photo-break">
+            <img src="images/about food truck.jpg" alt="Vendor in a flat cap leaning over the counter of a food truck">
+        </section>
+
+        <!-- BY THE NUMBERS -->
+        <section id="by-numbers" class="by-numbers">
+
+            <div class="numbers-grid">
+                <div class="numbers-intro">
+                    <h2 class="menu-title">BY THE NUMBERS</h2>
+                    <p>See how our growth has helped shape the Austin food scene and brought new flavors to every event.
+                    </p>
+                </div>
+                <div class="stat">
+                    <h3 class="element-title">90%</h3>
+                    <p class="section-subtitle">RETURNING CUSTOMERS</p>
+                </div>
+                <div class="stat">
+                    <h3 class="element-title">35+</h3>
+                    <p class="section-subtitle">MEALS ENJOYED</p>
+                </div>
+                <div class="stat">
+                    <h3 class="element-title">8</h3>
+                    <p class="section-subtitle">TIME IN BUSINESS</p>
+                </div>
+                <div class="stat">
+                    <h3 class="element-title">210+</h3>
+                    <p class="section-subtitle">EVENTS COMPLETED</p>
+                </div>
+                <div class="stat">
+                    <h3 class="element-title">77</h3>
+                    <p class="section-subtitle">CATERED OCCASIONS</p>
+                </div>
+                <div class="stat">
+                    <h3 class="element-title">24</h3>
+                    <p class="section-subtitle">HONORS RECEIVED</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-topbar">
+            <div class="footer-logo">
+                <img src="images/fuzzys logo yellow.png">
+            </div>
+            <div class="footer-socials">
+                <a href="https://facebook.com" target="_blank"><img src="images/facebook.png"></a>
+                <a href="https://instagram.com" target="_blank"><img src="images/instagram.png"></a>
+                <a href="https://x.com" target="_blank"><img src="images/twitter.png"></a>
+                <a href="https://youtube.com" target="_blank"><img src="images/youtube.png"></a>
+            </div>
+        </div>
+
+        <div class="footer-text">
+            <p>NO FUSS</p>
+            <p>JUST FLAVOR THAT FOLLOWS YOU</p>
+        </div>
+
+        <div class="footer-title">
+            <h1 class="footer-title">FUZZY'S TRUCK</h1>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
+    <script src="js/common.js"></script>
+
+    <script>
+        // BY THE NUMBERS: stats
+        gsap.from("#by-numbers .stat", {
+            ...wave,
+            scrollTrigger: {
+                trigger: "#by-numbers",
+                start: "top center",
+            }
+        });
+
+    </script>
+
+
+    <script src="js/mobile-menu.js"></script>
+
+</body>
+
+</html>

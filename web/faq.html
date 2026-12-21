@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | About | Fuzzy's</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/faq.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo"><img src="images/fuzzys logo red.png" a></div>
+        <div class="infobar active" id="mobile-menu">
+            <div class="menu-item"><a href="index.html">HOME</a></div>
+            <div class="menu-item"><a href="menu.html">MENU</a></div>
+            <div class="menu-item"><a href="gallery.html">GALLERY</a></div>
+            <div class="menu-item">
+                <div class="has-submenu"><a href="about.html">ABOUT</a>
+                    <div class="submenu"><a href="bythenumbers.html">BY THE NUMBERS</a><a href="faq.html">FAQ</a></div>
+                </div>
+            </div>
+            <div class="menu-item"><a href="locations.html">LOCATIONS</a></div>
+            <div class="menu-item"><a href="contact.html">CONTACT</a></div>
+        </div>
+        <div class="contactgrp">
+            <div class="contact-number"><img src="images/contact.png" alt="Contact our number +1840 841 25 69">
+                <p>+1840 841 25 69</p>
+            </div>
+            <div class="contact-btn"><a href="contact.html">CONTACT</a></div>
+        </div>
+        <div class="menu-toggle" id="menu-toggle"><img src="images/hamburger menu.png"></div>
+    </header>
+
+    <main>
+
+        <!-- REVIEWS -->
+        <section id="reviews" class="reviews">
+            <div class="review-image">
+                <img src="images/review sophie.jpg" alt="Sophie holding a red drink in front of a red food truck">
+            </div>
+
+            <div id="review-card" class="review-card">
+                <h2 class="menu-item review-text">EVERY MEAL FROM FUZZY'S IS A JOY, AND THEIR TEAM IS ALWAYS WARM AND
+                    FAST. GREAT FOR EVERY EVENT, BIG OR SMALL. I WOULD BOOK THEM AGAIN SOON!</h2>
+
+                <div class="review-footer">
+                    <div class="review-author">
+                        <h3 class="menu-item">SOPHIE MARTINEZ</h3>
+                        <p>New York, NY</p>
+                    </div>
+                    <div class="review-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq">
+            <div class="faq-intro">
+                <h3 class="section-subtitle">COMMON QUESTIONS</h3>
+                <h2 class="section-title">FREQUENTLY ASKED QUESTIONS<br>ABOUT OUR SERVICES</h2>
+            </div>
+
+            <div id="faq-list" class="faq-list">
+                <div class="faq-item faq-open">
+                    <div class="faq-question">
+                        <h3 class="menu-item">WHAT TYPES OF FOOD SERVICES ARE AVAILABLE?</h3>
+                    </div>
+                    <p>Elementra provides gourmet food truck catering, daily street food service, and corporate lunch
+                        programs. Enjoy fresh, creative fast food at events, city spots, or delivered to your
+                        workplace. Each service is tailored for quality and speed.</p>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 class="menu-item">HOW QUICKLY CAN ELEMENTRA SERVE AT MY EVENT?</h3>
+                    </div>
+                    <p>Elementra provides gourmet food truck catering, daily street food service, and corporate lunch
+                        programs. Enjoy fresh, creative fast food at events, city spots, or delivered to your
+                        workplace. Each service is tailored for quality and speed.</p>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 class="menu-item">CAN I CUSTOMIZE THE MENU FOR MY EVENT?</h3>
+                    </div>
+                    <p>Elementra provides gourmet food truck catering, daily street food service, and corporate lunch
+                        programs. Enjoy fresh, creative fast food at events, city spots, or delivered to your
+                        workplace. Each service is tailored for quality and speed.</p>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 class="menu-item">WHICH EVENTS OR GROUPS DOES ELEMENTRA SERVE?</h3>
+
+                    </div>
+                    <p>Elementra provides gourmet food truck catering, daily street food service, and corporate lunch
+                        programs. Enjoy fresh, creative fast food at events, city spots, or delivered to your
+                        workplace. Each service is tailored for quality and speed.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-topbar">
+            <div class="footer-logo">
+                <img src="images/fuzzys logo yellow.png">
+            </div>
+            <div class="footer-socials">
+                <a href="https://facebook.com" target="_blank"><img src="images/facebook.png"></a>
+                <a href="https://instagram.com" target="_blank"><img src="images/instagram.png"></a>
+                <a href="https://x.com" target="_blank"><img src="images/twitter.png"></a>
+                <a href="https://youtube.com" target="_blank"><img src="images/youtube.png"></a>
+            </div>
+        </div>
+
+        <div class="footer-text">
+            <p>NO FUSS</p>
+            <p>JUST FLAVOR THAT FOLLOWS YOU</p>
+        </div>
+
+        <div class="footer-title">
+            <h1 class="footer-title">FUZZY'S TRUCK</h1>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
+    <script src="js/common.js"></script>
+
+    <script>
+
+        // REVIEWS: card
+        gsap.from("#review-card", {
+            ...wave,
+            scrollTrigger: {
+                trigger: "#reviews",
+                start: "top center",
+            }
+        });
+
+        // FAQ: questions
+        gsap.from("#faq-list .faq-item", {
+            ...wave,
+            scrollTrigger: {
+                trigger: "#faq-list",
+                start: "top center",
+            }
+        });
+
+
+    </script>
+
+    <script src="js/mobile-menu.js"></script>
+
+</body>
+
+</html>
