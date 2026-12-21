@@ -252,8 +252,58 @@
 
     <script>
 
+        gsap.from("#our-story-image img", {
+            ...wave,
+            scrollTrigger: {
+                trigger: "#our-story",
+                start: "top center",
+            }
+        });
 
+        // TRUSTED BY: logos
+        gsap.from("#trusted-by .trusted-logos img", {
+            ...wave,
+            scrollTrigger: {
+                trigger: "#trusted-by",
+                start: "top center",
+            }
+        });
 
+        // OUR LEADERS: cards
+        gsap.from("#our-leaders .leader-card", {
+            ...wave,
+            scrollTrigger: {
+                trigger: "#our-leaders",
+                start: "top center",
+            }
+        });
+
+        // BY THE NUMBERS: stats
+        gsap.from("#by-numbers .stat", {
+            ...wave,
+            scrollTrigger: {
+                trigger: "#by-numbers",
+                start: "top center",
+            }
+        });
+
+        // REVIEWS: card
+        gsap.from("#review-card", {
+            ...wave,
+            scrollTrigger: {
+                trigger: "#reviews",
+                start: "top center",
+            }
+        });
+
+        // FAQ: questions
+        gsap.from("#faq-list .faq-item", {
+            ...wave,
+            scrollTrigger: {
+                trigger: "#faq-list",
+                start: "top center",
+            }
+        });
 
         // RED BAND: moves left
         gsap.fromTo("#banner-red .banner-track",
