@@ -418,7 +418,6 @@ header {
 .menu-toggle {
     display: none;
     cursor: pointer;
-    display: none;
     z-index: 1001;
 }
 
@@ -465,6 +464,7 @@ header {
 
     .contactgrp {
         margin-left: auto;
+        margin-right: 70px;
     }
 
     .contact-btn {
@@ -473,6 +473,10 @@ header {
 
     .menu-toggle {
         display: block;
+        position: absolute;
+        top: 50px;
+        right: 76px;
+        padding: 10px;
     }
 
     .infobar {
