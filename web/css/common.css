@@ -498,6 +498,10 @@ header {
         z-index: 1000;
     }
 
+    header .infobar a {
+        color: var(--beigewhite);
+    }
+
     .infobar.active {
         opacity: 1;
         right: 0;
