@@ -1135,6 +1135,14 @@
         width: 157px;
     }
 
+    .running-banner-text {
+        padding: 35px 0;
+    }
+
+    .running-banner-group p {
+        font-size: 35px;
+    }
+
 }
 
 @media (max-width: 720px) {
