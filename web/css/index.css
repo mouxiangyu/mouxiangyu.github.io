@@ -52,30 +52,33 @@
 }
 
 .running-banner-text {
-    background-color: var(--brown);
     display: flex;
-    flex-direction: row;
     align-items: center;
-    height: 135px;
     overflow: hidden;
+    background-color: var(--brown);
+    padding: 10px 0;
 }
 
-.running-banner-track {
-    display: flex;
-}
-
+.running-banner-track,
 .running-banner-group {
     display: flex;
     flex: 0 0 auto;
     align-items: center;
-    gap: 30px;
-    padding: 0 28px;
 }
 
-.running-banner-text p {
-    font-family: var(--lilita);
+.running-banner-group {
+    gap: 16px;
+    padding: 0 10px;
+}
+
+.running-banner-group p {
     color: var(--white);
+    font-family: var(--lilita);
     font-size: 70px;
+}
+
+.running-banner-group img {
+    display: block;
 }
 
 .street-cuisine {
@@ -146,6 +149,10 @@
 
 .experience-img {
     max-width: 768px;
+}
+
+.experience-img-mobile {
+    display: none;
 }
 
 .experience-img img {
@@ -343,6 +350,12 @@
     flex-wrap: wrap;
     align-items: center;
     gap: 0 8px;
+}
+
+.hr-title-icons {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
 }
 
 
@@ -620,6 +633,16 @@
     color: var(--beigewhite);
 }
 
+@media (max-width: 1392px) {
+    .home-reviews {
+        padding: 100px;
+    }
+
+    .home-reviews-content>h1 {
+        font-size: 200px;
+    }
+}
+
 @media (max-width: 1278px) {
     .mainpage {
         height: 739px;
@@ -746,6 +769,7 @@
 
     .home-reviews-content>h1 {
         margin-top: 50px;
+        font-size: 180px;
     }
 
     .truck-stop-text.berlin {
@@ -779,7 +803,212 @@
     .follow-socials-imgs img {
         width: 179px;
     }
+
+    .truck-stop-text.rome {
+        padding-top: 50px;
+    }
+
+    .truck-stop-text.rome h2 {
+        font-size: 120px;
+    }
+
 }
+
+@media (max-width: 1235px) {
+    .experience-food {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        width: 100%;
+        margin: 0;
+    }
+
+    .experience-img {
+        display: none;
+    }
+
+    .experience-img-mobile {
+        display: block;
+        width: 100%;
+    }
+
+    .experience-img-mobile img {
+        display: block;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .experience-text {
+        padding: 18px;
+    }
+
+    .experience-text h1 {
+        max-width: none;
+        margin-bottom: 18px;
+    }
+
+    .experience-text p {
+        max-width: none;
+        margin-bottom: 24px;
+    }
+
+    .experience-decor {
+        right: 4%;
+        bottom: -150px;
+    }
+
+    .explore-us {
+        padding: 170px 50px;
+    }
+
+    .explore-us-title {
+        max-width: none;
+    }
+
+    .explore-us-text {
+        flex-direction: column;
+    }
+
+    .explore-us-text>p {
+        padding-top: 10px;
+        margin: 0;
+        max-width: none;
+    }
+
+    .explore-us-menu,
+    .explore-menu-foods {
+        flex-direction: column;
+    }
+
+    .explore-menu-foods {
+        align-items: flex-start;
+        gap: 0;
+    }
+
+    .menu-food-text {
+        flex: 1;
+        width: 100%;
+    }
+
+    .menu-food-text p {
+        margin-top: 0px;
+    }
+
+    .truck-locate-title {
+        margin-left: 100px;
+        margin-bottom: 96px;
+    }
+
+    .truck-stop-text.berlin {
+        aspect-ratio: 3 / 2;
+        background-position: right center;
+        background-size: auto 100%;
+        padding-right: 50px;
+    }
+
+    .hr-reviews-group {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hr-reviews-group-content {
+        width: 100%;
+    }
+
+    .hr-reviews-group-content>div:first-child>img:last-child {
+        width: 100%;
+        height: auto;
+    }
+
+    .home-reviews-content>h1 {
+        font-size: 130px;
+    }
+
+    .locations-group>img {
+        left: 6%;
+        bottom: -40px;
+        width: 257px;
+    }
+}
+
+@media (max-width: 1090px) {
+    .street-cuisine-food {
+        flex-direction: column;
+    }
+
+    .home-reviews-content>h1 {
+        font-size: 110px;
+    }
+
+    .serving-fresh {
+        justify-content: center;
+    }
+
+    .serving-fresh-grp {
+        width: 100%;
+    }
+
+    .serving-fresh-grp h1,
+    .serving-fresh-grp p {
+        max-width: none;
+    }
+
+    .serving-fresh-grp .our-menu {
+        margin-top: 0px;
+    }
+}
+
+@media (max-width: 990px) {
+    .hero-text h1 {
+        font-size: 110px;
+        max-width: 650px;
+    }
+
+    .truck-stop-text.rome {
+        width: 88%;
+        min-height: 0;
+        aspect-ratio: 1536 / 828;
+        padding-top: 0;
+    }
+
+    .truck-stop-text.rome .rome-divider {
+        width: 80%;
+    }
+
+    .truck-stop-infos img {
+        width: 30px;
+    }
+
+    .locations-group>img {
+        width: 200px;
+    }
+}
+
+@media (max-width: 895px) {
+    .truck-stop-text.rome {
+        width: 88%;
+        min-height: 0;
+        aspect-ratio: 1536 / 828;
+        padding-top: 0;
+    }
+
+    .truck-stop-text.rome .rome-divider {
+        width: 80%;
+    }
+
+    .truck-stop-text.rome h2 {
+        font-size: 90px;
+    }
+
+
+    .locations-group>img {
+        left: 6%;
+        bottom: -70px;
+        width: 200px;
+    }
+}
+
+
 
 @media (max-width: 766px) {
 
@@ -789,7 +1018,7 @@
     }
 
     .hero-text h1 {
-        max-width: 579px;
+        max-width: 640px;
     }
 
     .home-burger,
@@ -812,7 +1041,7 @@
     }
 
     .street-cuisine-title h3 {
-        margin-bottom: 0px;
+        margin-bottom: 0;
     }
 
     .street-cuisine-food {
@@ -870,5 +1099,76 @@
 
     .explore-menu-foods {
         flex-direction: column;
+    }
+
+    .hr-title {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hr-title-text {
+        width: 100%;
+        text-align: left;
+    }
+
+    .hr-title-text-top,
+    .hr-title-text-middle,
+    .hr-title-text-bottom {
+        display: contents;
+    }
+
+    .hr-title-text h1 {
+        display: inline;
+    }
+
+    .hr-title-text-middle img {
+        width: 40px;
+    }
+
+    .home-reviews-content>h1 {
+        font-size: 100px;
+    }
+
+    .locations-group>img {
+        left: 6%;
+        bottom: -70px;
+        width: 157px;
+    }
+
+}
+
+@media (max-width: 720px) {
+
+    .home-reviews-content>h1 {
+        font-size: 90px;
+    }
+
+
+    .truck-locate-title {
+        margin-left: 100px;
+        margin-bottom: 50px;
+    }
+
+    .truck-stop-text.rome {
+        width: 95%;
+    }
+
+    .truck-stop-text.rome h2 {
+        font-size: 80px;
+    }
+
+    .truck-stop-infos p {
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width: 650px) {
+    .home-reviews-content>h1 {
+        font-size: 70px;
+    }
+
+    .truck-stop-text.rome h2 {
+        font-size: 70px;
     }
 }

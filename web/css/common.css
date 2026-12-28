@@ -578,6 +578,8 @@ footer {
 
 .footer-title h1 {
     text-align: center;
+    font-size: var(--hero-title-size);
+    line-height: 1;
 }
 
 @media (max-width: 1278px) {
@@ -616,5 +618,28 @@ footer {
     .footer-title {
         order: 3;
         width: 100%;
+    }
+}
+
+@media (max-width: 1021px) {
+    .footer-title h1 {
+        font-size: 90px;
+    }
+}
+
+@media (max-width: 723px) {
+    .footer-title h1 {
+        font-size: 80px;
+    }
+
+    .footer-socials img {
+        width: 40px;
+        height: auto;
+    }
+}
+
+@media (max-width: 655px) {
+    .footer-title h1 {
+        font-size: 65px;
     }
 }
