@@ -119,11 +119,6 @@
     margin-top: 16px;
 }
 
-/* smooth open and close (newest browsers; others just open instantly) */
-.faq-item::details-content {
-    overflow: hidden;
-}
-
 
 @media (max-width: 1278px) {
 
