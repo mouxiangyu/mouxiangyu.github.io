@@ -270,12 +270,15 @@
     }
 }
 
-@media (max-width: 887px) {
+@media (max-width: 900px) {
+    .berlin-content .location-list {
+        width: 60%;
+    }
+
     .form-consent span {
-        font-size: 10px;
+        font-size: 10.5px;
     }
 }
-
 
 @media (max-width: 766px) {
 
@@ -342,6 +345,7 @@
 
     .berlin-content .location-list {
         align-self: center;
+        width: 80%;
     }
 
     .location-berlin .location-icon,

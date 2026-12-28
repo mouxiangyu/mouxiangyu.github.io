@@ -186,7 +186,7 @@
     }
 
     .contact-intro {
-        flex: 1;
+        flex: 0.8;
     }
 
     /* title wraps naturally in the narrower column */
@@ -222,12 +222,12 @@
    MOBILE — 766px
    (very bottom of the file, after the tablet block)
    ========================================================================== */
-@media (max-width: 766px) {
+@media (max-width: 1080px) {
 
     .get-in-touch {
         flex-direction: column;
         gap: 40px;
-        padding: 150px 30px 20px;
+        padding: 150px 40px 50px;
     }
 
     .contact-intro>p {
@@ -248,10 +248,14 @@
         flex-direction: column;
     }
 
+    .form-consent {
+        font-size: 13px;
+    }
+
     /* === INSTAGRAM ===
        Two photos per row, square. */
     .instagram {
-        padding: 50px 20px 60px;
+        padding: 50px 40px 60px;
     }
 
     .instagram-gallery {

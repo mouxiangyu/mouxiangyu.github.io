@@ -17,6 +17,10 @@
     margin-bottom: 2px;
 }
 
+.menu-item {
+    margin: 0px;
+}
+
 /* one dish row */
 .dish {
     display: flex;
@@ -340,8 +344,7 @@
     }
 
     .main-dishes-images {
-        min-width: 0;
-        align-items: flex-start;
+        margin-top: 60px;
     }
 
 
@@ -441,6 +444,34 @@
     }
 }
 
+@media (max-width: 927px) {
+
+    /* === SNACKS & SIDES ===
+       Card on top, the two images side by side underneath. */
+    .snacks-sides {
+        flex-direction: column;
+        gap: 0px;
+        padding: 80px 60px;
+    }
+
+    .snacks-card {
+        flex: none;
+        padding: 40px 65px;
+    }
+
+    .snacks-card .dish-list {
+        margin-top: 32px;
+    }
+
+    .snacks-images {
+        width: 100%;
+    }
+
+    .snacks-img-burger,
+    .snacks-img-fries {
+        min-width: 0;
+    }
+}
 
 /* ==========================================================================
    MOBILE — 766px
@@ -449,7 +480,7 @@
 
     /* === PAGE TITLE === */
     .section-title.page-title {
-        padding: 90px 20px 0px;
+        padding: 140px 20px 0px;
     }
 
     /* === MAIN DISHES ===*/
@@ -457,7 +488,7 @@
         flex-direction: column;
         align-items: stretch;
         gap: 40px;
-        padding: 0 20px 60px;
+        padding: 0 50px 60px;
     }
 
     .main-dishes-images {
@@ -472,7 +503,7 @@
 
     /* === TRUCK FAVORITES ===*/
     .truck-favorites {
-        padding: 0 20px 60px;
+        padding: 0 50px 60px;
     }
 
     .favorites-container {
@@ -549,33 +580,6 @@
         min-height: 200px;
     }
 
-    /* === SNACKS & SIDES ===
-       Card on top, the two images side by side underneath. */
-    .snacks-sides {
-        flex-direction: column;
-        gap: 0px;
-        padding: 80px 30px;
-    }
-
-    .snacks-card {
-        flex: none;
-        padding: 40px 24px;
-    }
-
-    .snacks-card .dish-list {
-        margin-top: 32px;
-    }
-
-    .snacks-images {
-        width: 100%;
-    }
-
-    .snacks-img-burger,
-    .snacks-img-fries {
-        min-width: 0;
-    }
-
-
     /* === CALL TO ACTION BANNER ===*/
 
     .cta-banner {
@@ -584,6 +588,6 @@
         justify-content: flex-end;
         gap: 24px;
         min-height: 380px;
-        padding: 30px 20px;
+        padding: 50px 60px;
     }
 }

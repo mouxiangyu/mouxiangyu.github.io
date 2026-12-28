@@ -3,7 +3,6 @@
 }
 
 .photo-break img {
-    flex: 1;
     min-width: 0;
     aspect-ratio: 7 / 3;
     object-fit: cover;
@@ -22,7 +21,7 @@
 }
 
 .numbers-intro {
-    width: 50%;
+    width: calc(100% / 2 - calc(10px / 2));
 }
 
 .numbers-intro p {
@@ -34,7 +33,7 @@
 }
 
 .stat {
-    width: 25%;
+    width: calc(100% / 4 - calc(10px / 4));
 }
 
 .stat .element-title {
@@ -65,9 +64,10 @@
     }
 }
 
-@media (max-width: 766px) {
+
+@media (max-width: 872px) {
     .by-numbers {
-        padding: 50px 30px;
+        padding: 50px 40px;
     }
 
     .numbers-grid {
@@ -83,6 +83,6 @@
     }
 
     .stat {
-        width: 50%;
+        width: calc(100% / 2 - calc(30px / 2));
     }
 }

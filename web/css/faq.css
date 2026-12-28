@@ -15,7 +15,6 @@
 .review-image img {
     flex: 1;
     min-width: 0;
-    max-width: 660px;
     object-fit: cover;
 }
 
@@ -87,9 +86,32 @@
     gap: 24px;
 }
 
+.faq-question::-webkit-details-marker {
+    display: none;
+}
+
 .faq-question img {
-    width: 22px;
-    height: auto;
+    width: 46px;
+    height: 46px;
+    padding: 12px;
+    border-radius: 50%;
+    background-color: var(--beigewhite);
+    border: 2px solid var(--outline);
+    object-fit: contain;
+    cursor: pointer;
+}
+
+/* plus when closed, minus when open */
+.faq-item .icon-minus {
+    display: none;
+}
+
+.faq-item[open] .icon-minus {
+    display: block;
+}
+
+.faq-item[open] .icon-plus {
+    display: none;
 }
 
 .faq-item p {
@@ -97,17 +119,18 @@
     margin-top: 16px;
 }
 
+/* smooth open and close (newest browsers; others just open instantly) */
+.faq-item::details-content {
+    overflow: hidden;
+}
+
+
 @media (max-width: 1278px) {
 
     /* === REVIEWS === */
     .reviews {
         gap: 30px;
         padding: 150px 70px 60px;
-    }
-
-    .review-image {
-        flex: 1;
-        min-width: 0;
     }
 
     .review-image img {
@@ -147,7 +170,7 @@
     }
 
     .review-image img {
-        aspect-ratio: 5 / 2;
+        aspect-ratio: 1.5 / 1;
     }
 
     .review-card {
@@ -161,7 +184,7 @@
 
     /* === FAQ === */
     .faq {
-        padding: 50px 25px 80px;
+        padding: 50px 40px 80px;
     }
 
     .faq-list {
@@ -178,7 +201,7 @@
     }
 
     .faq-question img {
-        flex: none;
+        width: 46px;
     }
 
     .faq-item p {

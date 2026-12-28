@@ -13,7 +13,7 @@
 <body>
     <header>
         <div class="logo"><img src="images/fuzzys logo red.png" a></div>
-        <div class="infobar active" id="mobile-menu">
+        <div class="infobar" id="mobile-menu">
             <div class="menu-item"><a href="index.html">HOME</a></div>
             <div class="menu-item"><a href="menu.html">MENU</a></div>
             <div class="menu-item"><a href="gallery.html">GALLERY</a></div>
@@ -31,7 +31,7 @@
             </div>
             <div class="contact-btn"><a href="contact.html">CONTACT</a></div>
         </div>
-        <div class="menu-toggle" id="menu-toggle"><img src="images/hamburger menu.png"></div>
+        <div class="menu-toggle" id="menu-toggle"><img src="images/mobile menu dark.png"></div>
     </header>
 
     <main>
@@ -68,43 +68,49 @@
             </div>
 
             <div id="faq-list" class="faq-list">
-                <div class="faq-item faq-open">
-                    <div class="faq-question">
+                <details class="faq-item" name="faq" open>
+                    <summary class="faq-question">
                         <h3 class="menu-item">WHAT TYPES OF FOOD SERVICES ARE AVAILABLE?</h3>
-                    </div>
+                        <img class="icon-plus" src="images/plus icon.png" alt="">
+                        <img class="icon-minus" src="images/minus icon.png" alt="">
+                    </summary>
                     <p>Fuzzy's Truck provides gourmet food truck catering, daily street food service, and corporate
-                        lunch
-                        programs. Enjoy fresh, creative fast food at events, city spots, or delivered to your
+                        lunch programs. Enjoy fresh, creative fast food at events, city spots, or delivered to your
                         workplace. Each service is tailored for quality and speed.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <div class="faq-question">
+                <details class="faq-item" name="faq">
+                    <summary class="faq-question">
                         <h3 class="menu-item">HOW QUICKLY CAN FUZZY'S TRUCK SERVE AT MY EVENT?</h3>
-                    </div>
+                        <img class="icon-plus" src="images/plus icon.png" alt="">
+                        <img class="icon-minus" src="images/minus icon.png" alt="">
+                    </summary>
                     <p>For private events, setup and service are fast—most events are ready to serve within an hour.
                         Daily city service is even quicker, with hot meals on demand. We pride ourselves on prompt,
                         efficient delivery for every meal.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <div class="faq-question">
+                <details class="faq-item" name="faq">
+                    <summary class="faq-question">
                         <h3 class="menu-item">CAN I CUSTOMIZE THE MENU FOR MY EVENT?</h3>
-                    </div>
+                        <img class="icon-plus" src="images/plus icon.png" alt="">
+                        <img class="icon-minus" src="images/minus icon.png" alt="">
+                    </summary>
                     <p>Yes! We work with you to create a menu that suits your taste and event style. Our team is happy
                         to discuss dietary needs, seasonal items, and fun upgrades so your guests enjoy every bite. Your
                         event, your flavors.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <div class="faq-question">
+                <details class="faq-item" name="faq">
+                    <summary class="faq-question">
                         <h3 class="menu-item">WHICH EVENTS OR GROUPS DOES FUZZY'S TRUCK SERVE?</h3>
-
-                    </div>
+                        <img class="icon-plus" src="images/plus icon.png" alt="">
+                        <img class="icon-minus" src="images/minus icon.png" alt="">
+                    </summary>
                     <p>Our food trucks serve city streets, private parties, weddings, offices, and festivals. We cater
                         to local businesses, families, and community groups, bringing fresh fast food to all. No event
                         is too big or too small for us!</p>
-                </div>
+                </details>
             </div>
         </section>
     </main>
@@ -138,8 +144,7 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
     <script src="js/common.js"></script>
     <script src="js/faq.js"></script>
-    <script src="js/mobile-menu.js"></script>
-
+    <script src="js/menu-toggle-dark"></script>
 
 </body>
 

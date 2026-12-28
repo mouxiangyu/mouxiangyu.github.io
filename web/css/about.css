@@ -44,8 +44,18 @@
     margin: 20px 0;
 }
 
+.section-subtitle {
+    border: none;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.section-subtitle:hover {
+    color: var(--grey);
+}
+
 .our-story-intro p {
-    margin-bottom: 30px;
+    margin-bottom: 10px;
 }
 
 .our-story-vision .menu-item {
@@ -172,12 +182,7 @@
     }
 
     .our-story-image {
-        min-width: 0;
-    }
-
-
-    .our-story-content {
-        min-width: 0;
+        flex: 0.5;
     }
 
     /* === TRUSTED BY ===
@@ -252,22 +257,23 @@
         gap: 30px;
     }
 
-    .our-story-image {
-        flex: none;
-        width: 100%;
+    .our-story-content {
+        gap: 30px;
     }
 
-    .our-story-content {
-        flex: none;
-        gap: 30px;
+    .section-title {
+        line-height: 32px;
     }
 
     .our-story-intro br {
         display: none;
     }
 
-    /* === TRUSTED BY ===
-       Logos wrap, two per row, the last one centered. */
+    .our-story-intro p {
+        margin-bottom: 10px;
+    }
+
+    /* === TRUSTED BY ===*/
     .trusted-by {
         padding: 30px 30px 50px;
     }
@@ -294,7 +300,7 @@
     .our-leaders {
         flex-direction: column;
         gap: 30px;
-        padding: 50px 30px 70px;
+        padding: 50px 50px 70px;
     }
 
     .leaders-list {
