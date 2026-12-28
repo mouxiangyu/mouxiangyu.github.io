@@ -170,6 +170,10 @@
     padding-bottom: 140px;
 }
 
+.gallery-menu-mobile-img {
+    display: none;
+}
+
 .gallery-menu>div {
     flex: 1;
 }
@@ -428,5 +432,165 @@
         padding: 30px;
     }
 
+
+}
+
+@media (max-width: 1110px) {
+
+    .our-story {
+        padding: 180px 70px;
+    }
+
+    .our-story-images,
+    .our-story-text,
+    .our-story-intro {
+        flex-direction: column;
+    }
+
+    .our-story-text {
+        gap: 10px;
+    }
+
+    .our-story-chef {
+        max-width: none;
+    }
+
+    .our-story-truck {
+        max-width: none;
+    }
+
+    .our-story-about,
+    .our-story-founded {
+        max-width: none;
+    }
+
+    .our-story-intro p {
+        max-width: none;
+    }
+
+    .street-cuisine-food {
+        flex-direction: column;
+    }
+
+    .latest-news-title {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 20px;
+    }
+
+    .latest-news-title .section-title {
+        text-align: start;
+    }
+
+    .news-small-business,
+    .news-hidden-gem {
+        flex-direction: column;
+    }
+
+    .news-small-business {
+        padding: 40px 0;
+    }
+
+    .small-business-img,
+    .hidden-gem-img {
+        margin-right: 0;
+    }
+
+    .small-business-img img,
+    .hidden-gem-img img {
+        display: block;
+        width: 100%;
+    }
+
+    .news-main-title {
+        max-width: none;
+    }
+
+    .news-date,
+    .news-title,
+    .btn-read {
+        margin-top: 20px;
+    }
+
+    .gallery-menu {
+        flex-direction: column;
+    }
+
+    .gallery-menu>.handcut-fries>img,
+    .gallery-menu>.chicken-wrap>img {
+        display: none;
+    }
+
+    .gallery-menu-mobile-img {
+        display: block;
+    }
+
+    .gallery-menu-mobile-img img {
+        display: block;
+        width: 100%;
+    }
+
+    .gallery-menu>div>img,
+    .gallery-menu-mobile-img img {
+        height: 300px;
+        object-fit: cover;
+    }
+
+}
+
+@media (max-width: 766px) {
+    .by-numbers {
+        padding: 50px 0;
+    }
+
+    .numbers-grid {
+        row-gap: 40px;
+    }
+
+    .numbers-intro {
+        width: 100%;
+    }
+
+    .numbers-intro p {
+        max-width: none;
+    }
+
+    .stat {
+        width: 50%;
+    }
+
+    .guest-stories-title {
+        gap: 0;
+    }
+
+    .reviews {
+        flex-direction: column;
+        gap: 12px;
+        padding: 0px 20px;
+    }
+
+    .review-image img {
+        width: 100%;
+        max-width: none;
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .review-card {
+        flex: none;
+        padding: 24px;
+    }
+
+    .review-text {
+        margin-bottom: 40px;
+    }
+
+    .running-banner-text {
+        padding: 30px 0;
+    }
+
+    .running-banner-group p {
+        font-size: 35px;
+    }
 
 }
