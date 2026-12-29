@@ -1153,8 +1153,12 @@
 
 
     .truck-locate-title {
-        margin-left: 100px;
+        margin-left: 50px;
         margin-bottom: 50px;
+    }
+
+    .truck-stop-text.berlin h2 {
+        font-size: 35px;
     }
 
     .truck-stop-text.rome {
