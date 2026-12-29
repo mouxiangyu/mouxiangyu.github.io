@@ -1,4 +1,12 @@
 /*main page css*/
+.infobar a {
+    color: var(--dark);
+}
+
+.contact-number p {
+    color: var(--dark);
+}
+
 
 .mainpage {
     position: relative;
@@ -1176,6 +1184,10 @@
 }
 
 @media (max-width: 650px) {
+    .street-cuisine {
+        padding-top: 200px;
+    }
+
     .home-reviews-content>h1 {
         font-size: 70px;
     }
