@@ -285,7 +285,6 @@
     }
 
     .trusted-logos img {
-        flex: none;
         width: calc(100% / 2 - calc(30px / 2));
         height: 56px;
         object-fit: contain;
