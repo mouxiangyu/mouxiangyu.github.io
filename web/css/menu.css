@@ -454,11 +454,6 @@
         padding: 80px 60px;
     }
 
-    .snacks-card {
-        flex: none;
-        padding: 40px 65px;
-    }
-
     .snacks-card .dish-list {
         margin-top: 32px;
     }
@@ -564,7 +559,7 @@
     }
 
     .drinks-panel {
-        padding: 120px 90px;
+        padding: 120px 70px;
     }
 
     .drinks-line {
@@ -589,5 +584,11 @@
         gap: 24px;
         min-height: 380px;
         padding: 50px 60px;
+    }
+}
+
+@media (max-width: 650px) {
+    .wraps-tacos {
+        margin: 90px 20px;
     }
 }
