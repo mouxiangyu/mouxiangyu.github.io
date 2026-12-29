@@ -643,3 +643,9 @@ footer {
         font-size: 65px;
     }
 }
+
+@media (max-width: 505px) {
+    .footer-title h1 {
+        font-size: 50px;
+    }
+}
