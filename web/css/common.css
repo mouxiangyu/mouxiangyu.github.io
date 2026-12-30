@@ -556,7 +556,7 @@ header {
     }
 }
 
-@media (max-width: 393px) {
+@media (max-width: 402px) {
     header {
         padding: 30px 50px;
     }
@@ -686,7 +686,7 @@ footer {
     }
 }
 
-@media (max-width: 393px) {
+@media (max-width: 402px) {
     .footer-title h1 {
         font-size: 40px;
     }
