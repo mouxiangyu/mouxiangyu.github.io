@@ -85,4 +85,8 @@
     .stat {
         width: calc(100% / 2 - calc(30px / 2));
     }
+
+    .stat .element-title {
+        font-size: 50px;
+    }
 }
