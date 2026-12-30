@@ -149,7 +149,9 @@
     max-width: 410px;
 }
 
-
+.location-info {
+    color: var(--dark);
+}
 
 
 .gallery-menu {
