@@ -56,7 +56,7 @@
 /* === MAIN DISHES === */
 .main-dishes {
     display: flex;
-    gap: 100px;
+    gap: 150px;
     padding: 0 80px 100px;
 
 }
