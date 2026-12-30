@@ -1,0 +1,372 @@
+.london {
+    background-image: url(../images/london.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+
+.berlin {
+    background-image: url(../images/berlin.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+
+.rome {
+    background-image: url(../images/rome.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+
+.home-truck-locations {
+    padding: 140px 0 120px;
+    background-color: var(--beige);
+    padding-bottom: 250px;
+}
+
+.truck-locate-title {
+    margin-left: 226px;
+    margin-bottom: 96px;
+}
+
+.truck-locate-title h4 {
+    margin-bottom: 12px;
+}
+
+
+.locations-group {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    padding-bottom: 100px;
+}
+
+
+.truck-stop-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 6%;
+    color: var(--white);
+}
+
+.truck-stop-text h2,
+.truck-stop-text .rome-divider,
+.truck-stop-text .truck-stop-infos {
+    position: relative;
+    z-index: 1;
+}
+
+.truck-stop-text h2 {
+    margin-bottom: 34px;
+    color: var(--white);
+}
+
+.truck-stop-infos {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.info-locate,
+.info-time,
+.info-contact {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.truck-stop-infos img {
+    object-fit: contain;
+}
+
+.truck-stop-infos p {
+    color: var(--white);
+}
+
+.truck-stop-text.london {
+    width: min(1130px, calc(100% - 120px));
+    min-height: 540px;
+    margin: 0 auto;
+}
+
+
+
+.truck-stop-text.berlin {
+    align-items: flex-end;
+    min-height: 800px;
+    padding-right: 0%;
+}
+
+.truck-stop-text.berlin p {
+    max-width: 385px;
+    color: var(--dark);
+}
+
+.truck-stop-text.berlin h2,
+.truck-stop-text.berlin .truck-stop-infos {
+    width: 37%;
+    text-align: left;
+    color: var(--dark);
+}
+
+.truck-stop-text.rome {
+    align-items: center;
+    width: 80%;
+    max-width: 1216px;
+    min-height: 680px;
+    margin: 0 auto;
+}
+
+.truck-stop-text.rome h2 {
+    margin-bottom: 18px;
+}
+
+.rome-divider {
+    display: block;
+    width: 984px;
+    max-width: 100%;
+    height: 1px;
+    margin: 0 auto 24px;
+    background-color: var(--beigewhite)
+}
+
+
+.locations-group>img {
+    position: absolute;
+    z-index: 2;
+    left: 7%;
+    bottom: -230px;
+    width: 400px;
+}
+
+@media (max-width: 1278px) {
+    .truck-stop-text.berlin {
+        min-height: 0;
+        aspect-ratio: 2 / 1;
+        margin: 0 auto;
+    }
+
+
+    .locations-group>img {
+        left: 6%;
+        bottom: -40px;
+        width: 313px;
+    }
+
+    .home-truck-locations {
+        padding-top: 100px;
+        padding-bottom: 100px;
+    }
+
+    .truck-stop-text.rome {
+        padding-top: 50px;
+    }
+
+    .truck-stop-text.rome h2 {
+        font-size: 120px;
+    }
+
+
+}
+
+@media (max-width: 1235px) {
+    .truck-locate-title {
+        margin-left: 100px;
+        margin-bottom: 96px;
+    }
+
+    .truck-stop-text.berlin {
+        aspect-ratio: 3 / 2;
+        background-position: right center;
+        background-size: auto 100%;
+        padding-right: 50px;
+    }
+
+    .locations-group>img {
+        left: 6%;
+        bottom: -40px;
+        width: 257px;
+    }
+}
+
+@media (max-width: 990px) {
+    .truck-stop-text.rome {
+        width: 88%;
+        min-height: 0;
+        aspect-ratio: 1536 / 828;
+        padding-top: 0;
+    }
+
+    .truck-stop-text.rome .rome-divider {
+        width: 80%;
+    }
+
+    .truck-stop-infos img {
+        width: 30px;
+    }
+
+    .locations-group>img {
+        width: 200px;
+    }
+}
+
+
+@media (max-width: 895px) {
+    .truck-stop-text.rome {
+        width: 88%;
+        min-height: 0;
+        aspect-ratio: 1536 / 828;
+        padding-top: 0;
+    }
+
+    .truck-stop-text.rome .rome-divider {
+        width: 80%;
+    }
+
+    .truck-stop-text.rome h2 {
+        font-size: 90px;
+    }
+
+
+    .locations-group>img {
+        left: 6%;
+        bottom: -70px;
+        width: 200px;
+    }
+}
+
+@media (max-width: 766px) {
+    .locations-group>img {
+        left: 6%;
+        bottom: -70px;
+        width: 157px;
+    }
+}
+
+@media (max-width: 720px) {
+
+    .truck-locate-title {
+        margin-left: 50px;
+        margin-bottom: 50px;
+    }
+
+    .truck-stop-text.berlin h2 {
+        font-size: 35px;
+    }
+
+    .truck-stop-text.rome {
+        width: 95%;
+    }
+
+    .truck-stop-text.rome h2 {
+        font-size: 80px;
+    }
+
+    .truck-stop-infos p {
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+
+    .truck-stop-text.rome h2 {
+        font-size: 70px;
+    }
+}
+
+@media (max-width:505px) {
+    .truck-stop-text.rome {
+        width: 100%;
+    }
+
+    .truck-stop-text.berlin h2 {
+        font-size: 35px;
+    }
+
+    .truck-stop-text.rome h2 {
+        font-size: 65px;
+    }
+
+    .truck-stop-infos p {
+        font-size: 13px;
+    }
+
+    .truck-stop-infos img {
+        width: 25px;
+    }
+}
+
+@media (max-width: 393px) {
+    .truck-stop-text.berlin {
+        padding-right: 30px;
+    }
+
+    .truck-stop-text.berlin h2,
+    .truck-stop-text.berlin .truck-stop-infos {
+        width: 43%;
+    }
+
+    .truck-stop-text.berlin h2 {
+        font-size: 30px;
+        margin-bottom: 16px;
+    }
+
+    .truck-stop-text.berlin .truck-stop-infos {
+        gap: 8px;
+    }
+
+    .truck-stop-text.berlin .truck-stop-infos img {
+        width: 18px;
+    }
+
+    .truck-stop-infos p {
+        font-size: 11px;
+        line-height: 1.3;
+    }
+
+    .truck-stop-text.rome {
+        min-height: 0;
+        aspect-ratio: 3 / 2;
+    }
+
+    .truck-stop-text.rome h2 {
+        font-size: 36px;
+        margin-bottom: 10px;
+    }
+
+    .truck-stop-text.rome .rome-divider {
+        margin-bottom: 12px;
+    }
+
+    .truck-stop-text.rome .truck-stop-infos {
+        gap: 6px;
+    }
+
+    .truck-stop-text.rome .truck-stop-infos img {
+        width: 18px;
+    }
+
+    .truck-stop-text.berlin,
+    .truck-stop-text.rome {
+        font-size: 11px;
+        line-height: 1.3;
+    }
+
+    .home-truck-locations {
+        padding: 60px 0;
+    }
+
+    .locations-group>img {
+        left: 6%;
+        bottom: -20px;
+        width: 137px;
+    }
+}

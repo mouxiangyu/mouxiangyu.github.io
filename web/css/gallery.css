@@ -63,7 +63,8 @@
 .street-cuisine-food {
     display: flex;
     flex-direction: row;
-    max-width: 1379px;
+    flex-wrap: wrap;
+    max-width: 1300px;
     margin: 0 auto;
 }
 
@@ -74,7 +75,7 @@
 }
 
 .street-cuisine-food>div {
-    flex: 1;
+    flex: 1 1 40%;
     padding: 75px 48px;
     border: 1px solid var(--outline);
     text-align: left;
@@ -335,6 +336,8 @@
     display: block;
 }
 
+@media (max-width: 1300px) {}
+
 @media (max-width: 1278px) {
 
     .our-story-chef {
@@ -579,6 +582,26 @@
 
     .running-banner-group p {
         font-size: 35px;
+    }
+
+}
+
+@media (max-width: 393px) {
+    .our-story {
+        padding: 130px 37px;
+    }
+
+    .latest-news {
+        padding: 130px 37px;
+    }
+
+    .by-the-numbers {
+        padding: 50px 37px;
+    }
+
+    .follow-socials a {
+        width: 50px;
+        height: 50px;
     }
 
 }
