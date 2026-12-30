@@ -90,3 +90,13 @@
         font-size: 50px;
     }
 }
+
+@media (max-width: 450px) {
+    .stat .element-title {
+        font-size: 30px;
+    }
+
+    .stat .section-subtitle {
+        font-size: 10px;
+    }
+}
