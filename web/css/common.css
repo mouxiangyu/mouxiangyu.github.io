@@ -432,12 +432,19 @@ header {
 
 /*sub-menu*/
 .has-submenu {
+    position: relative;
     text-align: center;
 }
 
 .submenu {
-    opacity: 0;
     position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0;
     pointer-events: none;
     transition: all 1s;
     padding: 10px 15px;
@@ -487,7 +494,7 @@ header {
 
     .contactgrp {
         margin-left: auto;
-        margin-right: 20px;
+        margin-right: 80px;
     }
 
     .contact-btn {
@@ -501,8 +508,6 @@ header {
         right: 76px;
         padding: 10px;
     }
-
-
 
     .infobar {
         display: flex;
@@ -519,7 +524,7 @@ header {
         top: 0;
         right: -100%;
 
-        transition: all 0.3s ease;
+        transition: all 1s;
         z-index: 1000;
     }
 
@@ -565,6 +570,7 @@ header {
     header {
         padding: 30px 50px;
     }
+
 }
 
 /*footer css*/
