@@ -61,6 +61,7 @@
     /* menu */
     --menu-title-size: 35px;
     --menu-title-line-height: 39px;
+    --menu-title-margin-bottom: 24px;
     --menu-item-size: 23px;
     --menu-item-line-height: 1.2;
 
@@ -98,6 +99,7 @@
         --element-title-line-height: 40px;
         --menu-title-size: 28px;
         --menu-title-line-height: 39px;
+        --menu-title-margin-bottom: 18px;
         --menu-item-size: 20px;
         --footer-title-size: 171px;
         --footer-title-line-height: 232px;
@@ -123,8 +125,9 @@
         --section-highlight-title-line-height: 53px;
         --element-title-size: 31px;
         --element-title-line-height: 35px;
-        --menu-title-size: 19px;
+        --menu-title-size: 22px;
         --menu-title-line-height: 39px;
+        --menu-title-margin-bottom: 12px;
         --menu-item-size: 19px;
         --footer-title-size: 100px;
         --footer-title-line-height: 143px;
@@ -226,6 +229,7 @@ p {
     font-size: var(--menu-title-size);
     line-height: var(--menu-title-line-height);
     color: var(--dark);
+    margin-bottom: var(--menu-title-margin-bottom);
 }
 
 /* H2 menu-item */
@@ -267,7 +271,7 @@ p {
 .location-info {
     font-size: var(--location-info-size);
     line-height: var(--location-info-line-height);
-    color: var(--dark);
+    color: var(--white);
 }
 
 .location-label {
@@ -361,6 +365,10 @@ header {
     gap: 30px;
 }
 
+#info {
+    margin: 10px 0px;
+}
+
 .infobar .menu-item {
     font-size: 14px;
     line-height: 1;
@@ -422,12 +430,18 @@ header {
 }
 
 /*sub-menu*/
+.has-submenu {
+    text-align: center;
+}
+
 .submenu {
-    opacity: 0;
-    position: absolute;
-    pointer-events: none;
-    transition: all 1s;
-    padding: 10px 15px;
+    position: static;
+    opacity: 1;
+    pointer-events: auto;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .has-submenu:hover>.submenu {
@@ -438,6 +452,11 @@ header {
 .submenu a {
     display: block;
     padding: 5px;
+}
+
+.menu-item .submenu a {
+    font-size: 20px;
+    padding: 8px 0;
 }
 
 .has-submenu>a::after {
@@ -473,7 +492,7 @@ header {
 
     .menu-toggle {
         display: block;
-        position: absolute;
+        position: fixed;
         top: 50px;
         right: 76px;
         padding: 10px;

@@ -105,9 +105,8 @@
     width: 40%;
 }
 
-.location-berlin .location-info,
-.location-roma .location-info {
-    color: var(--white);
+.location-london .location-info {
+    color: var(--dark);
 }
 
 /* === 03. ROMA === */
