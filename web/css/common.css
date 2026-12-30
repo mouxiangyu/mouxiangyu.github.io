@@ -547,7 +547,7 @@ header {
 
     .submenu {
         top: 50%;
-        left: calc(100% + 20px);
+        left: 88%;
         transform: translateY(-50%);
     }
 }
@@ -710,4 +710,8 @@ footer {
     footer {
         max-height: 600px;
     }
+}
+
+body.menu-open {
+    overflow: hidden;
 }

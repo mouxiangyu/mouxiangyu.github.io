@@ -1,12 +1,17 @@
 const toggleButton = document.getElementById("menu-toggle");
 const infobar = document.getElementById("mobile-menu");
+const toggleIcon = toggleButton.querySelector("img");
+const openIcon = toggleIcon.getAttribute("src");
 
 toggleButton.addEventListener("click", () => {
-    infobar.classList.toggle("active");
-    // Change icon
-    if (infobar.classList.contains("active")) {
-        toggleButton.innerHTML = '<img src="images/cross menu.png" alt="Close menu">';
+    const isOpen = infobar.classList.toggle("active");
+    document.body.classList.toggle("menu-open", isOpen);
+
+    if (isOpen) {
+        toggleIcon.src = "images/cross menu.png";
+        toggleIcon.alt = "Close menu";
     } else {
-        toggleButton.innerHTML = '<img src="images/hamburger menu.png" alt="Open menu">';
+        toggleIcon.src = openIcon;
+        toggleIcon.alt = "Open menu";
     }
 });
