@@ -375,7 +375,7 @@ header {
 }
 
 .infobar a {
-    color: var(--white);
+    color: var(--dark);
     text-decoration: none;
     transition: var(--transition);
 }
@@ -402,10 +402,11 @@ header {
     width: auto;
 }
 
-.contact-number p {
+.contact-number a {
     font-family: var(--lilita);
-    color: var(--white);
+    color: var(--dark);
     font-size: 16px;
+    text-decoration: none;
 }
 
 .contact-btn a {
@@ -435,13 +436,11 @@ header {
 }
 
 .submenu {
-    position: static;
-    opacity: 1;
-    pointer-events: auto;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    opacity: 0;
+    position: absolute;
+    pointer-events: none;
+    transition: all 1s;
+    padding: 10px 15px;
 }
 
 .has-submenu:hover>.submenu {
@@ -452,6 +451,7 @@ header {
 .submenu a {
     display: block;
     padding: 5px;
+    white-space: nowrap;
 }
 
 .menu-item .submenu a {
@@ -464,26 +464,30 @@ header {
     margin-left: 2px;
 }
 
+.menu-item .submenu a {
+    font-size: 20px;
+    padding: 8px 0;
+}
+
 
 /*header media query*/
 
-@media (max-width: 1278px) {
+@media (max-width: 1490px) {
     .logo img {
         width: 196px;
     }
+}
+
+@media (max-width: 1278px) {
 
     .infobar {
         display: none;
     }
 
-    header {
-        justify-content: flex-start;
-        gap: 27px;
-    }
 
     .contactgrp {
         margin-left: auto;
-        margin-right: 70px;
+        margin-right: 20px;
     }
 
     .contact-btn {
@@ -492,11 +496,13 @@ header {
 
     .menu-toggle {
         display: block;
-        position: fixed;
+        position: absolute;
         top: 50px;
         right: 76px;
         padding: 10px;
     }
+
+
 
     .infobar {
         display: flex;
@@ -533,6 +539,12 @@ header {
     .menu-item a {
         font-size: 28px;
     }
+
+    .submenu {
+        top: 50%;
+        left: calc(100% + 20px);
+        transform: translateY(-50%);
+    }
 }
 
 @media (max-width: 766px) {
@@ -546,6 +558,12 @@ header {
 
     header {
         justify-content: space-between;
+    }
+}
+
+@media (max-width: 410px) {
+    header {
+        padding: 30px 50px;
     }
 }
 
@@ -655,6 +673,10 @@ footer {
         width: 40px;
         height: auto;
     }
+
+    .footer-socials {
+        gap: 50px;
+    }
 }
 
 @media (max-width: 655px) {
@@ -666,5 +688,20 @@ footer {
 @media (max-width: 505px) {
     .footer-title h1 {
         font-size: 50px;
+    }
+}
+
+@media (max-width: 402px) {
+    .footer-title h1 {
+        font-size: 40px;
+    }
+
+    .footer-socials img {
+        width: 35px;
+        height: auto;
+    }
+
+    footer {
+        max-height: 600px;
     }
 }

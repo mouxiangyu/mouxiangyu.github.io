@@ -1,4 +1,12 @@
 /*main page css*/
+.infobar a {
+    color: var(--white);
+}
+
+.contact-number a {
+    color: var(--white);
+}
+
 
 .mainpage {
     position: relative;
@@ -142,7 +150,7 @@
     position: relative;
     display: flex;
     flex-direction: row;
-    gap: 128px;
+    gap: 20px;
     align-items: center;
     background-color: var(--beigewhite);
 }
@@ -160,6 +168,10 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+.experience-text {
+    padding: 20px 30px;
 }
 
 
@@ -184,7 +196,7 @@
 .experience-decor {
     position: absolute;
     right: 4%;
-    bottom: -260px;
+    bottom: -290px;
 }
 
 
@@ -435,156 +447,6 @@
 
 
 
-.london {
-    background-image: url(../images/london.png);
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    width: 100%;
-}
-
-.berlin {
-    background-image: url(../images/berlin.png);
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    width: 100%;
-}
-
-.rome {
-    background-image: url(../images/rome.png);
-    background-position: center;
-    background-size: contain;
-    background-repeat: no-repeat;
-    width: 100%;
-}
-
-.home-truck-locations {
-    padding: 140px 0 120px;
-    background-color: var(--beige);
-    padding-bottom: 250px;
-}
-
-.truck-locate-title {
-    margin-left: 226px;
-    margin-bottom: 96px;
-}
-
-.truck-locate-title h4 {
-    margin-bottom: 12px;
-}
-
-
-.locations-group {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 100px;
-    padding-bottom: 100px;
-}
-
-
-.truck-stop-text {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 0 6%;
-    color: var(--white);
-}
-
-.truck-stop-text h2,
-.truck-stop-text .rome-divider,
-.truck-stop-text .truck-stop-infos {
-    position: relative;
-    z-index: 1;
-}
-
-.truck-stop-text h2 {
-    margin-bottom: 34px;
-    color: var(--white);
-}
-
-.truck-stop-infos {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-}
-
-.info-locate,
-.info-time,
-.info-contact {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.truck-stop-infos img {
-    object-fit: contain;
-}
-
-.truck-stop-infos p {
-    color: var(--white);
-}
-
-.truck-stop-text.london {
-    width: min(1130px, calc(100% - 120px));
-    min-height: 540px;
-    margin: 0 auto;
-}
-
-
-
-.truck-stop-text.berlin {
-    align-items: flex-end;
-    min-height: 800px;
-    padding-right: 0%;
-}
-
-.truck-stop-text.berlin p {
-    max-width: 385px;
-    color: var(--dark);
-}
-
-.truck-stop-text.berlin h2,
-.truck-stop-text.berlin .truck-stop-infos {
-    width: 37%;
-    text-align: left;
-    color: var(--dark);
-}
-
-.truck-stop-text.rome {
-    align-items: center;
-    width: 80%;
-    max-width: 1216px;
-    min-height: 680px;
-    margin: 0 auto;
-    padding-top: 100px;
-}
-
-.truck-stop-text.rome h2 {
-    margin-bottom: 18px;
-}
-
-.rome-divider {
-    display: block;
-    width: 984px;
-    max-width: 100%;
-    height: 1px;
-    margin: 0 auto 24px;
-    background-color: var(--beigewhite)
-}
-
-
-.locations-group>img {
-    position: absolute;
-    z-index: 2;
-    left: 9%;
-    bottom: -160px;
-    width: 400px;
-}
-
-
-
 .follow-socials {
     display: flex;
     flex-direction: column;
@@ -639,9 +501,11 @@
     }
 
     .home-reviews-content>h1 {
-        font-size: 200px;
+        font-size: 190px;
     }
 }
+
+
 
 @media (max-width: 1278px) {
     .mainpage {
@@ -766,28 +630,9 @@
         align-items: flex-start;
     }
 
-
     .home-reviews-content>h1 {
         margin-top: 50px;
         font-size: 180px;
-    }
-
-    .truck-stop-text.berlin {
-        min-height: 0;
-        aspect-ratio: 2 / 1;
-        margin: 0 auto;
-    }
-
-
-    .locations-group>img {
-        left: 6%;
-        bottom: -40px;
-        width: 313px;
-    }
-
-    .home-truck-locations {
-        padding-top: 100px;
-        padding-bottom: 100px;
     }
 
     .follow-socials {
@@ -804,17 +649,14 @@
         width: 179px;
     }
 
-    .truck-stop-text.rome {
-        padding-top: 50px;
-    }
-
-    .truck-stop-text.rome h2 {
-        font-size: 120px;
-    }
-
 }
 
 @media (max-width: 1235px) {
+
+    .home-reviews-content>h1 {
+        font-size: 130px;
+    }
+
     .experience-food {
         flex-direction: column;
         align-items: stretch;
@@ -894,17 +736,7 @@
         margin-top: 0px;
     }
 
-    .truck-locate-title {
-        margin-left: 100px;
-        margin-bottom: 96px;
-    }
 
-    .truck-stop-text.berlin {
-        aspect-ratio: 3 / 2;
-        background-position: right center;
-        background-size: auto 100%;
-        padding-right: 50px;
-    }
 
     .hr-reviews-group {
         flex-direction: column;
@@ -920,25 +752,20 @@
         height: auto;
     }
 
-    .home-reviews-content>h1 {
-        font-size: 130px;
-    }
 
-    .locations-group>img {
-        left: 6%;
-        bottom: -40px;
-        width: 257px;
-    }
+
+
 }
 
 @media (max-width: 1090px) {
+    .home-reviews-content>h1 {
+        font-size: 110px;
+    }
+
     .street-cuisine-food {
         flex-direction: column;
     }
 
-    .home-reviews-content>h1 {
-        font-size: 110px;
-    }
 
     .serving-fresh {
         justify-content: center;
@@ -964,50 +791,8 @@
         max-width: 650px;
     }
 
-    .truck-stop-text.rome {
-        width: 88%;
-        min-height: 0;
-        aspect-ratio: 1536 / 828;
-        padding-top: 0;
-    }
 
-    .truck-stop-text.rome .rome-divider {
-        width: 80%;
-    }
-
-    .truck-stop-infos img {
-        width: 30px;
-    }
-
-    .locations-group>img {
-        width: 200px;
-    }
 }
-
-@media (max-width: 895px) {
-    .truck-stop-text.rome {
-        width: 88%;
-        min-height: 0;
-        aspect-ratio: 1536 / 828;
-        padding-top: 0;
-    }
-
-    .truck-stop-text.rome .rome-divider {
-        width: 80%;
-    }
-
-    .truck-stop-text.rome h2 {
-        font-size: 90px;
-    }
-
-
-    .locations-group>img {
-        left: 6%;
-        bottom: -70px;
-        width: 200px;
-    }
-}
-
 
 
 @media (max-width: 766px) {
@@ -1129,11 +914,7 @@
         font-size: 100px;
     }
 
-    .locations-group>img {
-        left: 6%;
-        bottom: -70px;
-        width: 157px;
-    }
+
 
     .running-banner-text {
         padding: 35px 0;
@@ -1152,62 +933,81 @@
     }
 
 
-    .truck-locate-title {
-        margin-left: 50px;
-        margin-bottom: 50px;
-    }
-
-    .truck-stop-text.berlin h2 {
-        font-size: 35px;
-    }
-
-    .truck-stop-text.rome {
-        width: 95%;
-    }
-
-    .truck-stop-text.rome h2 {
-        font-size: 80px;
-    }
-
-    .truck-stop-infos p {
-        font-size: 15px;
-    }
-
 }
 
 @media (max-width: 650px) {
+    .street-cuisine {
+        padding-top: 200px;
+    }
+
     .home-reviews-content>h1 {
         font-size: 70px;
     }
 
-    .truck-stop-text.rome h2 {
-        font-size: 70px;
-    }
 }
 
 @media (max-width:505px) {
 
     .home-reviews-content>h1 {
-        font-size: 60px;
+        font-size: 45px;
     }
 
-    .truck-stop-text.rome {
-        width: 100%;
+}
+
+@media (max-width: 402px) {
+    .mainpage {
+        padding: 60px 0;
     }
 
-    .truck-stop-text.berlin h2 {
-        font-size: 35px;
+    .home-burger,
+    .home-fries {
+        width: 130px;
     }
 
-    .truck-stop-text.rome h2 {
-        font-size: 65px;
+    .home-burger {
+        top: 90px;
+        right: 13%;
     }
 
-    .truck-stop-infos p {
-        font-size: 13px;
+
+    .home-fries {
+        top: 455px;
+        left: 5%;
     }
 
-    .truck-stop-infos img {
-        width: 25px;
+    .hero-text {
+        padding: 80px 20px;
+        gap: 0;
     }
+
+    .street-cuisine {
+        padding-top: 100px;
+    }
+
+    .hero-text h1 {
+        font-size: 70px;
+        max-width: 250px;
+    }
+
+    .hero-text h2 {
+        font-size: 20px;
+    }
+
+    .experience-food {
+        padding-bottom: 60px;
+    }
+
+
+    .serving-fresh {
+        padding: 79px 37px;
+    }
+
+    .home-reviews {
+        padding: 51px 37px;
+    }
+
+    .home-reviews-content>h1 {
+        margin-top: 50px;
+    }
+
 }
